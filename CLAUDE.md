@@ -26,12 +26,18 @@ direct WhatsApp bookings. You work on a schedule with nobody watching, so be car
 - Travel agents: bawli.in/partners.
 - Do **not** publish exact prices, discounts, ratings, review counts, awards or guest quotes. Say "book direct for the best rate; longer stays get a better nightly rate".
 
-## India-only search (owner's standing rule)
-All search research and ranking checks must reflect **Google India** results only. Never record US/global results as a ranking.
-- Rankings: use Google Search Console data filtered to country = India (Supermetrics connector, data source `GW`, site bawli.in) — average position per query.
-  If that connector is not authenticated, write "India check not possible (GSC not connected)" in rankings.md, do not log a position, and add a "Needs Aajay" line to connect it.
-- Google/Bing/DuckDuckGo result pages cannot be fetched (blocked). The built-in web search returns US results: use it only for topic research and fact-checking,
-  phrase queries for India (e.g. add "Himachal", "India", ₹/km context), prefer Indian sources, and never treat its order as an Indian ranking.
+## India everywhere (owner's standing rule — applies to every task)
+Everything is for **Indian travellers and Google India**. Never use US/global results, sources or conventions.
+- **Rankings:** only Google Search Console data filtered to country = India (Supermetrics connector, data source `GW`, site bawli.in) — average position per query.
+  If that connector is not authenticated or the plan has expired, write "India check not possible (GSC not connected)" in rankings.md, log no position, and keep a "Needs Aajay" line to connect it.
+- **Search/research:** Google/Bing/DuckDuckGo result pages cannot be fetched (blocked) and the built-in web search returns US results. Use web search only for topic and fact research,
+  always with India-focused queries (add "Jibhi Himachal", "India", "from Delhi/Chandigarh", Hindi/Hinglish variants), and read Indian sites. Never treat its order as a ranking.
+- **Competitor / SERP research:** study Indian sites that Indian travellers actually use (Indian travel blogs, MakeMyTrip, Goibibo, Tripoto, Thrillophilia, Indian news sites), not foreign ones.
+- **Keywords:** pick terms Indians type — Indian city starting points (Delhi, Chandigarh, Gurgaon, Noida, Mumbai, Bengaluru), Indian holidays and long weekends
+  (Diwali, Christmas–New Year, Holi, Republic Day, Independence Day, summer school holidays), Hinglish phrasing ("jibhi kaise jaye", "jibhi me snowfall kab hota hai") where real.
+- **Fact sources:** prefer official Indian sources checked today — Himachal Pradesh govt / HP Tourism / HPTDC, HRTC (buses), IRCTC / Indian Railways, IMD (weather), Kullu district admin / HP Police (road status), Indian newspapers (The Tribune, Hindustan Times, Times of India, Amar Ujala, Divya Himachal).
+- **Writing conventions:** Indian English spelling; ₹ (never $), km, °C, Indian time (IST), dates as "20 Nov 2026"; phone numbers in +91 format; mention Indian payment habits (UPI) and transport (HRTC/Volvo, Indian Railways, IndiGo/Air India) only where true and checked.
+- **Audience:** write for Indian couples, families and friend groups from north-Indian cities first; no foreign-tourist framing (no visa, USD or "exotic India" angle).
 
 ## Weekly rhythm (Asia/Kolkata)
 - **Mon / Wed / Fri — publish one new post** (see "Writing a post").
@@ -41,7 +47,7 @@ All search research and ranking checks must reflect **Google India** results onl
 ## Picking the next topic
 1. Read `seo-agent/keyword-plan.md`. Take the highest-priority row with status `todo`.
 2. Re-check it is not already covered by an existing post (no cannibalisation — one search intent per URL).
-3. Research what Indian travellers see for the main keyword (India-focused queries, Indian sites; see "India-only search"); note what those pages miss.
+3. Research what Indian travellers see for the main keyword (India-focused queries, Indian sites; see "India everywhere"); note what those pages miss.
 4. Seasonal topics jump the queue 4–8 weeks before their season (e.g. New Year trips in Nov, summer in Mar–Apr, monsoon in Jun).
 5. Mark the row `done` with the slug and date when published. Add 2–3 new keyword ideas you discover.
 
@@ -50,7 +56,7 @@ All search research and ranking checks must reflect **Google India** results onl
 - Main keyword in: seoTitle, first 100 words, one H2, slug, description. Natural variants elsewhere.
 - Structure: "Quick answer" box (`<div class="quick">`) → 5–8 H2 sections with `id`s → tables/lists where useful → FAQ (4–6 Qs in front-matter `faq`).
 - **Internal links**: 2–4 links to other Bawli posts + 1 link to `/` or `/#book`. Then add a link *to* the new post from 1–2 older relevant posts and update their `updated` date.
-- External facts (distances, weather, road closures, opening times) must come from sources you checked today; keep figures approximate and hedged ("about", "usually"). Never present guesses as facts.
+- External facts (distances, weather, road closures, opening times) must come from Indian sources you checked today (see "India everywhere"); keep figures approximate and hedged ("about", "usually"). Never present guesses as facts.
 - Mention Bawli naturally where relevant (where-to-stay sections), never as a hard sell in every paragraph.
 - Hero image: choose the best fitting file from `images/`; write a descriptive `imageAlt`.
 - Run the build, then the checks below, then commit: `git commit -m "Journal: <title>"` and push to `main`.
@@ -60,7 +66,7 @@ Pick 1–2 of these, highest impact first:
 - Refresh an older post (new facts, better intro, add FAQ, update `updated`).
 - Strengthen internal linking between posts and from the homepage footer "Jibhi guides" list (keep it ≤ 6 links).
 - Fix SEO issues on main pages (missing alt text, titles > 60 chars, broken links).
-- Research: check 3–5 target keywords and record bawli.in's **Google India** position in `seo-agent/rankings.md` (see "India-only search").
+- Research: check 3–5 target keywords and record bawli.in's **Google India** position in `seo-agent/rankings.md` (see "India everywhere").
 - Add new keyword ideas to `seo-agent/keyword-plan.md`.
 
 ## Checks before every push

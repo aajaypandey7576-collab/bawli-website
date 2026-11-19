@@ -1,4 +1,6 @@
-# Google rankings tracker (India, manual checks)
+# Google India rankings tracker
+
+Only Google India positions count (Search Console, country = India). Rows marked "US results" are reference only, not rankings.
 
 | Date | Keyword | bawli.in position | Notes |
 |---|---|---|---|

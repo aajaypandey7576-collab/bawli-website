@@ -2,6 +2,7 @@
 
 Priority 1 = highest. Status: todo / done (slug, date). One search intent per URL.
 Seasonal rows jump the queue 4–8 weeks before their season.
+India only: keywords are what Indian travellers search on Google India (Indian cities, Indian holidays, Hinglish variants). See CLAUDE.md "India everywhere".
 
 | Pri | Main keyword | Supporting keywords | Intent | Status |
 |---|---|---|---|---|
