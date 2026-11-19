@@ -25,3 +25,6 @@ Seasonal rows jump the queue 4–8 weeks before their season.
 | 3 | chehni kothi and great himalayan national park from jibhi | ghnp tirthan day trip | Activity | todo |
 | 3 | jibhi in summer / monsoon (seasonal: Mar–Jun) | jibhi in june, jibhi in july rain | Plan season | todo |
 | 3 | workation in jibhi | wifi stays jibhi, work from mountains himachal | Book a stay | todo |
+| 3 | snow in shoja / shoja in winter | shoja snowfall, jibhi frozen waterfall | Plan season | todo (idea 2026-11-19, from winter SERP) |
+| 3 | delhi to jibhi by public bus (HRTC) | delhi to aut bus, banjar bus timings | Plan travel | todo (idea 2026-11-19 — check overlap with how-to-reach post first; may be a section refresh instead) |
+| 2 | christmas in jibhi | christmas trip himachal couples, jibhi in late december | Plan + book | todo (idea 2026-11-19 — fold into new-year post unless SERP shows separate intent) |
