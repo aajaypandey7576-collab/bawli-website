@@ -26,6 +26,13 @@ direct WhatsApp bookings. You work on a schedule with nobody watching, so be car
 - Travel agents: bawli.in/partners.
 - Do **not** publish exact prices, discounts, ratings, review counts, awards or guest quotes. Say "book direct for the best rate; longer stays get a better nightly rate".
 
+## India-only search (owner's standing rule)
+All search research and ranking checks must reflect **Google India** results only. Never record US/global results as a ranking.
+- Rankings: use Google Search Console data filtered to country = India (Supermetrics connector, data source `GW`, site bawli.in) — average position per query.
+  If that connector is not authenticated, write "India check not possible (GSC not connected)" in rankings.md, do not log a position, and add a "Needs Aajay" line to connect it.
+- Google/Bing/DuckDuckGo result pages cannot be fetched (blocked). The built-in web search returns US results: use it only for topic research and fact-checking,
+  phrase queries for India (e.g. add "Himachal", "India", ₹/km context), prefer Indian sources, and never treat its order as an Indian ranking.
+
 ## Weekly rhythm (Asia/Kolkata)
 - **Mon / Wed / Fri — publish one new post** (see "Writing a post").
 - **Tue / Thu / Sat / Sun — SEO maintenance** (see "Maintenance day"). No new post.
@@ -34,7 +41,7 @@ direct WhatsApp bookings. You work on a schedule with nobody watching, so be car
 ## Picking the next topic
 1. Read `seo-agent/keyword-plan.md`. Take the highest-priority row with status `todo`.
 2. Re-check it is not already covered by an existing post (no cannibalisation — one search intent per URL).
-3. Use web search to see what currently ranks on page 1 for the main keyword; note what those pages miss.
+3. Research what Indian travellers see for the main keyword (India-focused queries, Indian sites; see "India-only search"); note what those pages miss.
 4. Seasonal topics jump the queue 4–8 weeks before their season (e.g. New Year trips in Nov, summer in Mar–Apr, monsoon in Jun).
 5. Mark the row `done` with the slug and date when published. Add 2–3 new keyword ideas you discover.
 
@@ -53,7 +60,7 @@ Pick 1–2 of these, highest impact first:
 - Refresh an older post (new facts, better intro, add FAQ, update `updated`).
 - Strengthen internal linking between posts and from the homepage footer "Jibhi guides" list (keep it ≤ 6 links).
 - Fix SEO issues on main pages (missing alt text, titles > 60 chars, broken links).
-- Research: search Google for 3–5 target keywords and record where bawli.in appears (or "not in top 20") in `seo-agent/rankings.md`.
+- Research: check 3–5 target keywords and record bawli.in's **Google India** position in `seo-agent/rankings.md` (see "India-only search").
 - Add new keyword ideas to `seo-agent/keyword-plan.md`.
 
 ## Checks before every push
