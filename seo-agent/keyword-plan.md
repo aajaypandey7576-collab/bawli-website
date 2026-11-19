@@ -1,0 +1,27 @@
+# Bawli keyword plan
+
+Priority 1 = highest. Status: todo / done (slug, date). One search intent per URL.
+Seasonal rows jump the queue 4–8 weeks before their season.
+
+| Pri | Main keyword | Supporting keywords | Intent | Status |
+|---|---|---|---|---|
+| 1 | treehouse in jibhi with jacuzzi | jacuzzi treehouse jibhi, luxury treehouse jibhi | Book a stay | done (treehouse-in-jibhi-with-private-jacuzzi, 2026-11-19) |
+| 1 | jibhi in winter / snowfall in jibhi | jibhi in december, jibhi in january, does it snow in jibhi | Plan season | done (jibhi-in-winter-snowfall-guide, 2026-11-19) |
+| 1 | how to reach jibhi from delhi | delhi to jibhi distance, delhi to jibhi bus, nearest airport to jibhi | Plan travel | done (how-to-reach-jibhi-from-delhi, 2026-11-19) |
+| 1 | jibhi new year trip (seasonal: publish by early Dec) | new year in jibhi, christmas in jibhi, new year getaway himachal couples | Plan + book | todo |
+| 1 | romantic stay in jibhi for couples | honeymoon in jibhi, couple stay jibhi, anniversary getaway himachal | Book a stay | todo |
+| 2 | things to do in jibhi | places to visit in jibhi, jibhi sightseeing | Plan trip | todo |
+| 2 | jibhi itinerary 2 days / 3 days | weekend trip to jibhi, jibhi 3 day plan | Plan trip | todo |
+| 2 | jibhi waterfall and mini thailand | how to reach jibhi waterfall, mini thailand jibhi | Local guide | todo |
+| 2 | best time to visit jibhi | jibhi weather month by month | Plan season | todo |
+| 2 | where to stay in jibhi | best stays in jibhi, jibhi homestay vs treehouse | Book a stay | todo |
+| 2 | jalori pass and serolsar lake trek from jibhi | jalori pass road status, serolsar lake trek | Activity | todo |
+| 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | todo |
+| 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | todo |
+| 3 | manali to jibhi | jibhi from manali day trip | Plan travel | todo |
+| 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | todo |
+| 3 | jibhi trip budget | jibhi trip cost for couple | Plan trip | todo |
+| 3 | cafes in jibhi | best food in jibhi, where to eat jibhi | Local guide | todo |
+| 3 | chehni kothi and great himalayan national park from jibhi | ghnp tirthan day trip | Activity | todo |
+| 3 | jibhi in summer / monsoon (seasonal: Mar–Jun) | jibhi in june, jibhi in july rain | Plan season | todo |
+| 3 | workation in jibhi | wifi stays jibhi, work from mountains himachal | Book a stay | todo |
