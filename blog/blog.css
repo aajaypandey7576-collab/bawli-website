@@ -24,7 +24,7 @@ h2{font-size:clamp(28px,4vw,38px);margin:1.8em 0 .5em}
 h3{font-size:24px;margin:1.4em 0 .3em}
 .dek{font-size:21px;color:var(--mute);margin:0 0 18px}
 .meta{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--mute);border-top:1px solid var(--faint);border-bottom:1px solid var(--faint);padding:12px 0;margin:22px 0 28px}
-.hero{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:18px;margin:8px 0 6px}
+.hero{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:18px;margin:8px 0 6px}
 .cap{font-size:13px;color:var(--mute);margin-bottom:30px}
 article p,article li{color:rgba(245,241,234,.9)}
 article ul,article ol{padding-left:22px}
@@ -48,7 +48,7 @@ th{color:var(--gold);font-weight:600;font-size:14px;letter-spacing:.04em}
 .related{margin:30px 0 60px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
 .card{background:var(--ink-2);border:1px solid var(--faint)!important;border-radius:16px;overflow:hidden;color:var(--ivory)!important;display:block}
-.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 .card div{padding:14px 16px 18px}
 .card span{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 .card h3{margin:.3em 0 .2em;font-size:22px}
