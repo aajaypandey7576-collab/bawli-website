@@ -29,6 +29,48 @@
   status = 301
   force = true
 
+# Old blog URLs from the previous site still indexed in Google India (Search Console, 19 Nov 2026).
+# Approved by Aajay on 19 Nov 2026. Not forced: if a post is published at the same slug, the real page wins.
+[[redirects]]
+  from = "/blog/delhi-to-jibhi"
+  to = "/blog/how-to-reach-jibhi-from-delhi/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/delhi-to-jibhi/*"
+  to = "/blog/how-to-reach-jibhi-from-delhi/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/jibhi-travel-guide"
+  to = "/blog/how-to-reach-jibhi-from-delhi/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/jibhi-travel-guide/*"
+  to = "/blog/how-to-reach-jibhi-from-delhi/"
+  status = 301
+
+[[redirects]]
+  from = "/blog/places-to-visit-near-jibhi"
+  to = "/blog/"
+  status = 302
+
+[[redirects]]
+  from = "/blog/places-to-visit-near-jibhi/*"
+  to = "/blog/"
+  status = 302
+
+[[redirects]]
+  from = "/blog/best-time-to-visit-jibhi"
+  to = "/blog/"
+  status = 302
+
+[[redirects]]
+  from = "/blog/best-time-to-visit-jibhi/*"
+  to = "/blog/"
+  status = 302
+
 [[headers]]
   for = "/blog/*"
   [headers.values]

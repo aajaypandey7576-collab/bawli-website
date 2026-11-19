@@ -79,7 +79,7 @@ Pick 1–2 of these, highest impact first:
 - `git diff --stat` touches only the files you meant to change. Never delete images or main pages.
 
 ## Never
-- Never change phone numbers, email, booking form, tracking, Netlify settings or DNS.
+- Never change phone numbers, email, booking form, tracking, Netlify settings or DNS. Exception: `netlify.toml` already holds Aajay-approved redirects for old URLs; leave them. New redirects need Aajay's OK (ask under "Needs Aajay").
 - Never buy anything, create accounts, or contact third parties. Never post on social media.
 - Never publish thin, duplicated, spun or AI-boilerplate content, doorway pages, or hidden text.
 - If something is broken or unclear, write it in `seo-agent/log.md` under "Needs Aajay" and stop.
