@@ -28,8 +28,9 @@ direct WhatsApp bookings. You work on a schedule with nobody watching, so be car
 
 ## India everywhere (owner's standing rule — applies to every task)
 Everything is for **Indian travellers and Google India**. Never use US/global results, sources or conventions.
-- **Rankings:** only Google Search Console data filtered to country = India (Supermetrics connector, data source `GW`, site bawli.in) — average position per query.
-  If that connector is not authenticated or the plan has expired, write "India check not possible (GSC not connected)" in rankings.md, log no position, and keep a "Needs Aajay" line to connect it.
+- **Rankings:** only Google Search Console data filtered to country = India (site `sc-domain:bawli.in`) — average position per query — via whichever connector works:
+  Supermetrics (data source `GW`), Windsor.ai, or an India-located rank tracker (OpenSEO / OpenRush, location India, google.co.in). Try them in that order.
+  If none is connected or working (Supermetrics trial expired on 11 Aug 2026), write "India check not possible (GSC not connected)" in rankings.md, log no position, and keep a "Needs Aajay" line to connect it.
 - **Search/research:** Google/Bing/DuckDuckGo result pages cannot be fetched (blocked) and the built-in web search returns US results. Use web search only for topic and fact research,
   always with India-focused queries (add "Jibhi Himachal", "India", "from Delhi/Chandigarh", Hindi/Hinglish variants), and read Indian sites. Never treat its order as a ranking.
 - **Competitor / SERP research:** study Indian sites that Indian travellers actually use (Indian travel blogs, MakeMyTrip, Goibibo, Tripoto, Thrillophilia, Indian news sites), not foreign ones.
