@@ -8,7 +8,7 @@ Output:  blog/<slug>/index.html, blog/index.html, sitemap.xml, robots.txt
 Run from the repo root:  python3 tools/build_blog.py
 No third-party packages needed.
 """
-import html, json, os, re, sys
+import hashlib, html, json, os, re, sys
 from datetime import date
 
 SITE = "https://www.bawli.in"
@@ -54,6 +54,7 @@ def load_posts():
 
 
 def head(title, desc, url, image, extra=""):
+    CSSV = hashlib.md5(open(os.path.join(ROOT, "blog", "blog.css"), "rb").read()).hexdigest()[:8]
     return f"""<!doctype html>
 <html lang="en-IN">
 <head>
@@ -72,7 +73,7 @@ def head(title, desc, url, image, extra=""):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/images/logo.png">
 {FONT}
-<link rel="stylesheet" href="/blog/blog.css">
+<link rel="stylesheet" href="/blog/blog.css?v={CSSV}">
 {extra}
 </head>
 <body>
