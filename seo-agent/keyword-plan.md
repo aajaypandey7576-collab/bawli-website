@@ -9,7 +9,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 1 | treehouse in jibhi with jacuzzi | jacuzzi treehouse jibhi, luxury treehouse jibhi | Book a stay | done (treehouse-in-jibhi-with-private-jacuzzi, 2026-11-19) |
 | 1 | jibhi in winter / snowfall in jibhi | jibhi in december, jibhi in january, does it snow in jibhi | Plan season | done (jibhi-in-winter-snowfall-guide, 2026-11-19) |
 | 1 | how to reach jibhi from delhi | delhi to jibhi distance, delhi to jibhi bus, nearest airport to jibhi | Plan travel | done (how-to-reach-jibhi-from-delhi, 2026-11-19) |
-| 1 | jibhi new year trip (seasonal: publish by early Dec) | new year in jibhi, christmas in jibhi, new year getaway himachal couples | Plan + book | todo |
+| 1 | jibhi new year trip (seasonal: publish by early Dec) | new year in jibhi, christmas in jibhi, new year getaway himachal couples | Plan + book | done (jibhi-new-year-trip, 2026-11-20) |
 | 1 | romantic stay in jibhi for couples | honeymoon in jibhi, couple stay jibhi, anniversary getaway himachal | Book a stay | todo |
 | 1 | things to do in jibhi | places to visit in jibhi, jibhi sightseeing, places near jibhi | Plan trip | todo — USE SLUG `places-to-visit-near-jibhi` (old URL already has Google India impressions) |
 | 2 | jibhi itinerary 2 days / 3 days | weekend trip to jibhi, jibhi 3 day plan | Plan trip | todo |
@@ -28,4 +28,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | workation in jibhi | wifi stays jibhi, work from mountains himachal | Book a stay | todo |
 | 3 | snow in shoja / shoja in winter | shoja snowfall, jibhi frozen waterfall | Plan season | todo (idea 2026-11-19, from winter SERP) |
 | 3 | delhi to jibhi by public bus (HRTC) | delhi to aut bus, banjar bus timings | Plan travel | todo (idea 2026-11-19 — check overlap with how-to-reach post first; may be a section refresh instead) |
-| 2 | christmas in jibhi | christmas trip himachal couples, jibhi in late december | Plan + book | todo (idea 2026-11-19 — fold into new-year post unless SERP shows separate intent) |
+| 2 | christmas in jibhi | christmas trip himachal couples, jibhi in late december | Plan + book | covered inside jibhi-new-year-trip (2026-11-20); separate post only if GSC shows separate intent |
+| 3 | jibhi vs manali for new year | manali new year crowd alternative, quiet new year himachal | Compare | todo (idea 2026-11-20 — Manali NY traffic jams are a yearly news story) |
+| 3 | jibhi in january | jibhi trip january snow, republic day long weekend himachal | Plan season | todo (idea 2026-11-20 — check overlap with winter guide; may be a refresh) |
+| 3 | sainj banjar road / jibhi road condition today | banjar road status, aut to jibhi road | Plan travel | todo (idea 2026-11-20 — needs reliable live source; maybe a section in how-to-reach) |
