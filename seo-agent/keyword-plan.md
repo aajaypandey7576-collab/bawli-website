@@ -6,7 +6,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 
 | Pri | Main keyword | Supporting keywords | Intent | Status |
 |---|---|---|---|---|
-| 1 | treehouse in jibhi with jacuzzi | jacuzzi treehouse jibhi, luxury treehouse jibhi | Book a stay | done (treehouse-in-jibhi-with-private-jacuzzi, 2026-11-19) |
+| 1 | treehouse in jibhi with jacuzzi | jacuzzi treehouse jibhi, luxury treehouse jibhi, hotels in jibhi with jacuzzi, jibhi resort with jacuzzi (GSC India 2026-11-21) | Book a stay | done (treehouse-in-jibhi-with-private-jacuzzi, 2026-11-19) |
 | 1 | jibhi in winter / snowfall in jibhi | jibhi in december, jibhi in january, does it snow in jibhi | Plan season | done (jibhi-in-winter-snowfall-guide, 2026-11-19) |
 | 1 | how to reach jibhi from delhi | delhi to jibhi distance, delhi to jibhi bus, nearest airport to jibhi | Plan travel | done (how-to-reach-jibhi-from-delhi, 2026-11-19) |
 | 1 | jibhi new year trip (seasonal: publish by early Dec) | new year in jibhi, christmas in jibhi, new year getaway himachal couples | Plan + book | done (jibhi-new-year-trip, 2026-11-20) |
@@ -32,3 +32,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | jibhi vs manali for new year | manali new year crowd alternative, quiet new year himachal | Compare | todo (idea 2026-11-20 — Manali NY traffic jams are a yearly news story) |
 | 3 | jibhi in january | jibhi trip january snow, republic day long weekend himachal | Plan season | todo (idea 2026-11-20 — check overlap with winter guide; may be a refresh) |
 | 3 | sainj banjar road / jibhi road condition today | banjar road status, aut to jibhi road | Plan travel | todo (idea 2026-11-20 — needs reliable live source; maybe a section in how-to-reach) |
+| 3 | treks from jibhi | jibhi trek, easy treks near jibhi, chehni kothi / serolsar / raghupur fort trek | Activity | todo (idea 2026-11-21 from GSC India query "jibhi trek" — may fold into the jalori/serolsar post) |
+| 3 | tree house in shoja | shoja treehouse stay, shoja jibhi stay | Book a stay | todo (idea 2026-11-21 — homepage already #1 in GSC India; likely a section in where-to-stay, not its own post) |
+| 3 | jibhi tirthan valley hotels | stay between jibhi and tirthan, tirthan valley jibhi hotels | Book a stay | todo (idea 2026-11-21 from GSC India — fits the jibhi vs tirthan vs shoja post) |

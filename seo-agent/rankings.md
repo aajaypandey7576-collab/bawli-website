@@ -21,3 +21,10 @@ Only Google India positions count (Search Console, country = India). Rows marked
 | 2026-11-19 | jibhi places to visit | ~57 (3 impr) | OLD URL /blog/places-to-visit-near-jibhi/ — no longer exists |
 | 2026-11-19 | best time to visit jibhi | 70 (1 impr) | OLD URL /blog/jibhi-travel-guide/; Hindi query on /blog/best-time-to-visit-jibhi/ at 95 |
 | 2026-11-19 | jibhi in winter / new posts | no data yet | 3 new posts launched today; GSC lags ~2–3 days |
+| 2026-11-21 | treehouse in jibhi with jacuzzi | **1** (3 impr, homepage) | GSC Google India, last 28 days (Windsor.ai, country = India). Tiny samples — directional only. |
+| 2026-11-21 | treehouse in jibhi / treehouse jibhi / jibhi tree house stay / tree house in jibhi himachal pradesh | **1** (1–2 impr each, homepage) | GSC India |
+| 2026-11-21 | jibhi resort with jacuzzi | **1.7** (3 impr, homepage) | GSC India; also "hotels in jibhi with jacuzzi" **1** (2 impr) |
+| 2026-11-21 | bawli treehouse jibhi (brand) | **5.5–6** (4 impr, 1 click, homepage) | GSC India; still below OTA listings |
+| 2026-11-21 | how to reach jibhi from delhi | 76 (1 impr) | still the OLD URL /blog/delhi-to-jibhi/ (now 301 → new post); new post has no India impressions yet |
+| 2026-11-21 | jibhi best time to visit / jibhi tourist places / jibhi trek | 69–97 (1 impr each) | OLD URLs only; new posts at those slugs not written yet |
+| 2026-11-21 | new posts (winter, delhi, new year, treehouse) | no India data yet | only stray query "road closures" (143) on the treehouse post; GSC lags a few days |
