@@ -155,6 +155,7 @@ def render_post(p, all_posts):
       <h2>Stay above the river at Bawli</h2>
       <p>Private duplex treehouse with its own jacuzzi, plus a riverside cottage, in central Jibhi. Breakfast included. Book direct for the best rate.</p>
       <div class="row"><a class="btn" href="/#book">Check your dates</a><a class="btn ghost" href="{WA}" rel="nofollow">WhatsApp +91 85276 26040</a></div>
+      <p class="follow">Follow Bawli: <a href="https://www.instagram.com/bawli.treehouse/" rel="noopener">Instagram</a> · <a href="https://youtu.be/MgBOdW1Kgss" rel="noopener">YouTube treehouse walkthrough</a></p>
     </section>
     <div class="author"><img src="/images/logo.png" alt="Bawli"><div><strong style="color:var(--ivory)">{AUTHOR}</strong> runs Bawli Treehouse in Jibhi and hosts guests year-round. Questions about your trip? <a href="{WA}" rel="nofollow">Message us on WhatsApp</a>.</div></div>
   </article>
