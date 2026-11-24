@@ -19,6 +19,8 @@ One line per run, newest at the bottom. "Needs Aajay" items go in their own sect
 
 - 2026-11-24 (Tue, maintenance) — Google India check via Windsor.ai (GSC, country = India, last 28 days): winter post now on page 1 for 5 snowfall/winter queries (4–9.5, incl. Hinglish "jibhi m snowfall kab hota hai" 7.3); "delhi se jibhi kaise jaye" 8.3; "places near jibhi within 50 kms" 9.75; homepage #1 for jacuzzi/treehouse queries; brand 3.4–4.6 → rankings.md. Internal links: added links to /blog/places-to-visit-near-jibhi/ from /blog/treehouse-in-jibhi-with-private-jacuzzi/ and /blog/how-to-reach-jibhi-from-delhi/ (updated 24 Nov, related lists updated); added "within about 50 km" line to places post. 3 new keyword ideas from GSC (nearest airport, tree house price, shimla to jibhi). Next: Wed 25 Nov — romantic stay in Jibhi for couples.
 
+- 2026-11-24 — Deploy check: pushed 18b1857 to main; live-page fetch was blocked this run (curl timeout, WebFetch permission timeout), so the live check could not be done. Please glance at /blog/places-to-visit-near-jibhi/ (should say "within about 50 km").
+
 ## Needs Aajay
 - Ask happy guests for Google reviews on the Google Business Profile, and add the bawli.in link there.
 - Brand search "bawli treehouse jibhi" in Google India: bawli.in is around position 6 (Search Console), below OTA listings. Adding www.bawli.in as the website on Google Business Profile and OTA listings should help.
