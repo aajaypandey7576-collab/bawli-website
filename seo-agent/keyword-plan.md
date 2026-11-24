@@ -38,3 +38,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | chehni kothi trek | chehni kothi from jibhi, shringa rishi temple bagi | Activity | todo (idea 2026-11-23 — sources disagree on distance/time; a precise local guide could win) |
 | 3 | jibhi places to visit in winter | what is open in jibhi in december, jalori pass closed what to do | Plan season | todo (idea 2026-11-23 — covered as a section in places-to-visit-near-jibhi; watch GSC before a separate post) |
 | 3 | serolsar lake trek from jalori | serolsar lake distance, serolsar lake in november | Activity | todo (idea 2026-11-23 — fold into the jalori/serolsar row) |
+| 3 | jibhi nearest airport | nearest airport to jibhi, bhuntar to jibhi distance | Plan travel | todo (idea 2026-11-24 from GSC India: old URL ranked 13 — make sure how-to-reach post answers it in the first lines; section, not a new post) |
+| 3 | jibhi tree house price | treehouse in jibhi price per night | Book a stay | todo (idea 2026-11-24 from GSC India, homepage #2 — no prices may be published; answer with "book direct for the best rate" in where-to-stay post) |
+| 3 | shimla to jibhi | shimla to jibhi distance, shimla to jibhi bus | Plan travel | todo (idea 2026-11-24 from GSC India: old URL at 85–88, 3 impr) |
