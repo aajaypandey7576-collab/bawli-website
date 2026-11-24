@@ -23,3 +23,4 @@ One line per run, newest at the bottom. "Needs Aajay" items go in their own sect
 - India ranking data now comes from Windsor.ai (Search Console), on a trial (last 30 days only). When it ends, India checks stop unless a plan is taken.
 - Tracking check: partners.html has GA4 (gtag G-QM3P3J9T11) pasted inline, and index.html/partners.html carry Meta Pixel <noscript> tags from the old live-site import (index.html has it twice). If Netlify snippet injection also adds these, GA4 on /partners may double-count. Agent has not touched them (tracking rule) — please check in Netlify snippet settings and say if they should be removed.
 - 24 Nov 2026: Added 10 real Bawli treehouse photos (owner-supplied, colour-corrected, 4K masters in images/stay/*-4k.jpg, 1600px WebP for page) to the homepage gallery; gallery scroll length 260vh -> 480vh. URLs: /#gallery
+- 24 Nov 2026: Fixed body overflow-x:hidden -> clip so sticky/pinned sections (gallery) work again.
