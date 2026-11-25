@@ -23,6 +23,8 @@ One line per run, newest at the bottom. "Needs Aajay" items go in their own sect
 
 - 2026-11-25 (Wed, publish) — New post /blog/romantic-stay-in-jibhi-for-couples/ (~1,760 words; keyword "romantic stay in jibhi for couples"; original: couple-fit table, month-by-month couples table, stay-type privacy table, 6 WhatsApp questions, 3-day honeymoon plan + winter variant). Sources read today: travelcoffee.in, Thrillophilia, Holidify, MakeMyTrip, Tripoto, The Tribune (x2), ThePrint/PTI 13 Nov 2026 advisory. Removed "romantic stay in jibhi" keyword from the treehouse post (avoid cannibalisation); links to new post added from /blog/treehouse-in-jibhi-with-private-jacuzzi/ and /blog/jibhi-new-year-trip/ (updated 25 Nov); homepage footer "Jibhi guides" now 6 links. Blog footer already shows Instagram + YouTube. No Canva graphic (hero = images/stay/jacuzzi-dusk-1600.webp). 3 new keyword ideas. Next: Fri 27 Nov — best time to visit jibhi (slug best-time-to-visit-jibhi).
 
+- 2026-11-25 — Deploy check: pushed 4932c5d to main; live-page fetch blocked again this run (curl returned nothing, WebFetch permission timeout), so the live check could not be done. Please open /blog/romantic-stay-in-jibhi-for-couples/ once to confirm it is live.
+
 ## Needs Aajay
 - Ask happy guests for Google reviews on the Google Business Profile, and add the bawli.in link there.
 - Brand search "bawli treehouse jibhi" in Google India: bawli.in is around position 6 (Search Console), below OTA listings. Adding www.bawli.in as the website on Google Business Profile and OTA listings should help.
@@ -31,3 +33,4 @@ One line per run, newest at the bottom. "Needs Aajay" items go in their own sect
 - 24 Nov 2026: Added 10 real Bawli treehouse photos (owner-supplied, colour-corrected, 4K masters in images/stay/*-4k.jpg, 1600px WebP for page) to the homepage gallery; gallery scroll length 260vh -> 480vh. URLs: /#gallery
 - 24 Nov 2026: Fixed body overflow-x:hidden -> clip so sticky/pinned sections (gallery) work again.
 - 24 Nov 2026: Search Console shows both http://www.bawli.in/ and https://www.bawli.in/ as separate homepage URLs. Please check in Netlify (Domain management → HTTPS) that "Force HTTPS" is on so http redirects to https; agent does not change Netlify settings.
+- 25 Nov 2026: Live-site checks from the agent are blocked two runs in a row (curl + WebFetch to www.bawli.in time out). If you want automatic deploy verification, allow WebFetch for bawli.in in this scheduled task.
