@@ -21,6 +21,8 @@ One line per run, newest at the bottom. "Needs Aajay" items go in their own sect
 
 - 2026-11-24 — Deploy check: pushed 18b1857 to main; live-page fetch was blocked this run (curl timeout, WebFetch permission timeout), so the live check could not be done. Please glance at /blog/places-to-visit-near-jibhi/ (should say "within about 50 km").
 
+- 2026-11-25 (Wed, publish) — New post /blog/romantic-stay-in-jibhi-for-couples/ (~1,760 words; keyword "romantic stay in jibhi for couples"; original: couple-fit table, month-by-month couples table, stay-type privacy table, 6 WhatsApp questions, 3-day honeymoon plan + winter variant). Sources read today: travelcoffee.in, Thrillophilia, Holidify, MakeMyTrip, Tripoto, The Tribune (x2), ThePrint/PTI 13 Nov 2026 advisory. Removed "romantic stay in jibhi" keyword from the treehouse post (avoid cannibalisation); links to new post added from /blog/treehouse-in-jibhi-with-private-jacuzzi/ and /blog/jibhi-new-year-trip/ (updated 25 Nov); homepage footer "Jibhi guides" now 6 links. Blog footer already shows Instagram + YouTube. No Canva graphic (hero = images/stay/jacuzzi-dusk-1600.webp). 3 new keyword ideas. Next: Fri 27 Nov — best time to visit jibhi (slug best-time-to-visit-jibhi).
+
 ## Needs Aajay
 - Ask happy guests for Google reviews on the Google Business Profile, and add the bawli.in link there.
 - Brand search "bawli treehouse jibhi" in Google India: bawli.in is around position 6 (Search Console), below OTA listings. Adding www.bawli.in as the website on Google Business Profile and OTA listings should help.

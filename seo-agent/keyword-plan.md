@@ -10,7 +10,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 1 | jibhi in winter / snowfall in jibhi | jibhi in december, jibhi in january, does it snow in jibhi | Plan season | done (jibhi-in-winter-snowfall-guide, 2026-11-19) |
 | 1 | how to reach jibhi from delhi | delhi to jibhi distance, delhi to jibhi bus, nearest airport to jibhi | Plan travel | done (how-to-reach-jibhi-from-delhi, 2026-11-19) |
 | 1 | jibhi new year trip (seasonal: publish by early Dec) | new year in jibhi, christmas in jibhi, new year getaway himachal couples | Plan + book | done (jibhi-new-year-trip, 2026-11-20) |
-| 1 | romantic stay in jibhi for couples | honeymoon in jibhi, couple stay jibhi, anniversary getaway himachal | Book a stay | todo |
+| 1 | romantic stay in jibhi for couples | honeymoon in jibhi, couple stay jibhi, anniversary getaway himachal | Book a stay | done (romantic-stay-in-jibhi-for-couples, 2026-11-25) |
 | 1 | things to do in jibhi | places to visit in jibhi, jibhi sightseeing, places near jibhi | Plan trip | done (places-to-visit-near-jibhi, 2026-11-23) |
 | 2 | jibhi itinerary 2 days / 3 days | weekend trip to jibhi, jibhi 3 day plan | Plan trip | todo |
 | 2 | jibhi waterfall and mini thailand | how to reach jibhi waterfall, mini thailand jibhi | Local guide | todo |
@@ -41,3 +41,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | jibhi nearest airport | nearest airport to jibhi, bhuntar to jibhi distance | Plan travel | todo (idea 2026-11-24 from GSC India: old URL ranked 13 — make sure how-to-reach post answers it in the first lines; section, not a new post) |
 | 3 | jibhi tree house price | treehouse in jibhi price per night | Book a stay | todo (idea 2026-11-24 from GSC India, homepage #2 — no prices may be published; answer with "book direct for the best rate" in where-to-stay post) |
 | 3 | shimla to jibhi | shimla to jibhi distance, shimla to jibhi bus | Plan travel | todo (idea 2026-11-24 from GSC India: old URL at 85–88, 3 impr) |
+| 3 | jibhi honeymoon package / jibhi manali honeymoon | jibhi honeymoon package from delhi, manali jibhi honeymoon 4n5d | Plan + book | todo (idea 2026-11-25 — SERP full of OTA/agent packages; answer as a "plan it yourself vs package" section, not a doorway page) |
+| 3 | private cottage in jibhi for couples | couple friendly stay jibhi, private room jibhi river | Book a stay | todo (idea 2026-11-25 — watch GSC; likely served by the couples post) |
+| 3 | jalori pass open or closed today | jalori pass status, aut luhri road jalori snow | Plan travel | todo (idea 2026-11-25 — Tribune reports closures every winter; needs a live source before any post) |
