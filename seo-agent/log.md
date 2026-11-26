@@ -26,6 +26,7 @@ One line per run, newest at the bottom. "Needs Aajay" items go in their own sect
 - 2026-11-25 — Deploy check: pushed 4932c5d to main; live-page fetch blocked again this run (curl returned nothing, WebFetch permission timeout), so the live check could not be done. Please open /blog/romantic-stay-in-jibhi-for-couples/ once to confirm it is live.
 
 - 2026-11-26 (Thu, maintenance) — GSC Google India check (Windsor.ai, last 28 days, country = India) for all posts → rankings.md. Refreshed /blog/how-to-reach-jibhi-from-delhi/ (updated 26 Nov): "where is Jibhi" intro line, new "Jibhi distance from nearby cities" table, Shimla route via Jalori/Mandi with Tribune citation, 2 new FAQs (where is Jibhi, Shimla distance), Banjar–Jibhi corrected to ~8 km and Bhuntar to ~50–60 km. Targets old-URL queries now 301'd here (jibhi kaise jaye 9, jibhi travel guide 12, nearest airport 13, where is jibhi 64, shimla to jibhi distance 85). Sources read today: The Tribune (9 Feb 2025, 18 Oct 2025), discoverwithdheeraj.com (upd. 5 Oct 2026), Tripoto Banjar valley, jibhi.life Shimla-to-Jibhi (upd. 24 Nov 2026). 2 keyword ideas added. Live check: www.bawli.in still blocked by the session proxy (403).
+- 2026-11-26 — Deploy check: Netlify production deploy of e8d3840 is "ready" (published 08:18 UTC; blog/how-to-reach-jibhi-from-delhi/index.html uploaded). Live-page fetch still blocked, so checked via the Netlify API.
 
 ## Needs Aajay
 - Ask happy guests for Google reviews on the Google Business Profile, and add the bawli.in link there.
