@@ -44,3 +44,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | jibhi honeymoon package / jibhi manali honeymoon | jibhi honeymoon package from delhi, manali jibhi honeymoon 4n5d | Plan + book | todo (idea 2026-11-25 — SERP full of OTA/agent packages; answer as a "plan it yourself vs package" section, not a doorway page) |
 | 3 | private cottage in jibhi for couples | couple friendly stay jibhi, private room jibhi river | Book a stay | todo (idea 2026-11-25 — watch GSC; likely served by the couples post) |
 | 3 | jalori pass open or closed today | jalori pass status, aut luhri road jalori snow | Plan travel | todo (idea 2026-11-25 — Tribune reports closures every winter; needs a live source before any post) |
+| 3 | jibhi lake | serolsar lake jibhi, lake near jibhi | Local guide | todo (idea 2026-11-26 from GSC India: places post at 59, 2 impr — people likely mean Serolsar; add a clear Serolsar line in places post / fold into jalori-serolsar post) |
+| 3 | villages near jibhi | chehni village, ghiyagi, shoja village walk | Local guide | todo (idea 2026-11-26 from GSC India: places post at 8 — strengthen the villages section before any new post) |
+| 3 | where is jibhi / jibhi distance | jibhi distance from shimla, banjar to jibhi distance | Plan travel | covered (distance table added to how-to-reach-jibhi-from-delhi, 2026-11-26) |
