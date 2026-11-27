@@ -14,7 +14,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 1 | things to do in jibhi | places to visit in jibhi, jibhi sightseeing, places near jibhi | Plan trip | done (places-to-visit-near-jibhi, 2026-11-23) |
 | 2 | jibhi itinerary 2 days / 3 days | weekend trip to jibhi, jibhi 3 day plan | Plan trip | todo |
 | 2 | jibhi waterfall and mini thailand | how to reach jibhi waterfall, mini thailand jibhi | Local guide | todo |
-| 2 | best time to visit jibhi | jibhi weather month by month, जिभी घूमने का सबसे अच्छा समय | Plan season | todo — USE SLUG `best-time-to-visit-jibhi` (old URL has Google India impressions) |
+| 2 | best time to visit jibhi | jibhi weather month by month, जिभी घूमने का सबसे अच्छा समय | Plan season | done (best-time-to-visit-jibhi, 2026-11-27) |
 | 2 | where to stay in jibhi | best stays in jibhi, jibhi homestay vs treehouse | Book a stay | todo |
 | 2 | jalori pass and serolsar lake trek from jibhi | jalori pass road status, serolsar lake trek | Activity | todo |
 | 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | todo |
@@ -47,3 +47,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | jibhi lake | serolsar lake jibhi, lake near jibhi | Local guide | todo (idea 2026-11-26 from GSC India: places post at 59, 2 impr — people likely mean Serolsar; add a clear Serolsar line in places post / fold into jalori-serolsar post) |
 | 3 | villages near jibhi | chehni village, ghiyagi, shoja village walk | Local guide | todo (idea 2026-11-26 from GSC India: places post at 8 — strengthen the villages section before any new post) |
 | 3 | where is jibhi / jibhi distance | jibhi distance from shimla, banjar to jibhi distance | Plan travel | covered (distance table added to how-to-reach-jibhi-from-delhi, 2026-11-26) |
+| 3 | flights to jibhi | jibhi airport, bhuntar airport to jibhi | Plan travel | todo (idea 2026-11-27 from GSC India: how-to-reach post at 11.5 + old URL 11.7, 5 impr — striking distance; add "no flights to Jibhi itself, fly to Bhuntar/Chandigarh" in the first 100 words on next maintenance day) |
+| 3 | jibhi in monsoon / is jibhi safe in july | jibhi in july, jibhi rain landslide | Plan season | todo (idea 2026-11-27 — covered as a section in best-time-to-visit-jibhi; separate post only before Jun 2027 if GSC shows demand) |
+| 3 | long weekend trip from delhi 2027 himachal | republic day 2027 long weekend trip, holi 2027 hill station | Plan trip | todo (idea 2026-11-27 — 2027 long-weekend table now in best-time post; watch GSC in Jan) |

@@ -40,3 +40,7 @@ Only Google India positions count (Search Console, country = India). Rows marked
 | 2026-11-26 | places to visit near jibhi | "places near jibhi within 50 kms" **9.1** (7), "villages near jibhi" **8** (1, new), "fort near jibhi" 12 (1); "jibhi tourist places" 42.7 (3, was 59); "places near jibhi" 43–70; "jibhi lake" 59 (2) | GSC India; post 3 days old |
 | 2026-11-26 | best time to visit jibhi | 66–95 (old URLs, 3–5 impr); "snowfall in jibhi in which month" 7 (1) on old /blog/best-time-to-visit-jibhi/ | GSC India; new post at that slug due Fri 27 Nov |
 | 2026-11-26 | romantic stay in jibhi for couples | no India data yet | post 1 day old |
+| 2026-11-27 | best time to visit jibhi | old URLs only: /blog/jibhi-travel-guide/ 65.8 (4 impr), old /blog/best-time-to-visit-jibhi/ 95 (3); "best time to visit jibhi himachal pradesh" 63 (2); Hindi "जिभी घूमने का सबसे अच्छा समय कौन सा है" 58 (2); "snowfall in jibhi in which month" 7 (1) | GSC Google India, last 28 days via Windsor.ai (country = India). New post published at /blog/best-time-to-visit-jibhi/ today — re-check ~11 Dec. |
+| 2026-11-27 | treehouse in jibhi / jibhi tree house | **1** (12 impr) / **1.3** (12 impr), homepage | GSC India; "treehouse in jibhi with jacuzzi" 1 (13 impr https+http); still 0 clicks — new title went live 27 Nov, judge CTR 11–18 Dec |
+| 2026-11-27 | flights to jibhi | 11.5 (2 impr, how-to-reach post) + 11.7 (3, old URL) | GSC India — striking distance, added to keyword plan |
+
