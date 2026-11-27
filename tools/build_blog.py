@@ -120,8 +120,8 @@ def render_post(p, all_posts):
     graph = [
         {"@type": "BlogPosting", "@id": url + "#article", "headline": p["title"], "description": p["description"],
          "image": SITE + p["image"], "datePublished": p["date"], "dateModified": p["updated"],
-         "author": {"@type": "Person", "name": AUTHOR, "jobTitle": "Founder & Host, Bawli Treehouse"},
-         "publisher": {"@type": "Organization", "name": "Bawli Treehouse", "logo": {"@type": "ImageObject", "url": SITE + "/images/logo.png"}},
+         "author": {"@type": "Person", "name": AUTHOR, "jobTitle": "Founder & Host, Bawli Treehouse", "url": SITE + "/", "worksFor": {"@id": SITE + "/#lodging"}},
+         "publisher": {"@type": "Organization", "name": "Bawli Treehouse", "url": SITE + "/", "logo": {"@type": "ImageObject", "url": SITE + "/images/logo.png"}, "sameAs": ["https://www.instagram.com/bawli.treehouse/", "https://youtu.be/MgBOdW1Kgss"]},
          "mainEntityOfPage": url, "keywords": ", ".join(p.get("keywords", [])), "wordCount": words, "inLanguage": "en-IN"},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},

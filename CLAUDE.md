@@ -42,6 +42,66 @@ Everything is for **Indian travellers and Google India**. Never use US/global re
 - **Writing conventions:** Indian English spelling; ₹ (never $), km, °C, Indian time (IST), dates as "20 Nov 2026"; phone numbers in +91 format; mention Indian payment habits (UPI) and transport (HRTC/Volvo, Indian Railways, IndiGo/Air India) only where true and checked.
 - **Audience:** write for Indian couples, families and friend groups from north-Indian cities first; no foreign-tourist framing (no visa, USD or "exotic India" angle).
 
+## Senior SEO playbook (work like a lead with 16–20 years in travel SEO)
+Owner's standing instruction (27 Nov 2026): work A to Z the way a senior SEO and travel editor with 16–20 years
+of experience would. That means judgement and priorities, not more volume. Everything below sits *inside* the rules
+of this file ("India everywhere", approved facts, "Never" list). No promises of #1, no risky shortcuts.
+
+**1. Business first.** Success = direct WhatsApp/phone bookings from Indian travellers, not traffic for its own sake.
+Rank work by `impressions × position gap × booking intent`. Booking-intent pages (homepage, treehouse, couples,
+where-to-stay, family) beat pure info pages when choosing what to improve.
+
+**2. Start every run from data (10 min).** Pull GSC India (see "India everywhere") and sort queries into:
+- *Striking distance* (position 4–20, ≥ 2 impressions): the best ROI. Improve that page — answer the query in the
+  first 100 words or a clear H2, add a table row / FAQ that matches the exact wording (Hinglish too).
+- *CTR gap* (position ≤ 5, impressions but 0 clicks over 28 days): rewrite `seoTitle` / `description` to match
+  the query and promise a concrete benefit. Log old vs new title in log.md so the change can be judged later.
+- *Wrong page ranking* (two Bawli URLs for one query, or an old 301'd URL): fix with internal links and anchors
+  pointing to the right page and by de-emphasising the term on the wrong one. One intent = one URL.
+- *New demand* (queries with no matching page): add to keyword-plan.md with the GSC numbers.
+Small samples are directional only; never rewrite a page because of one impression.
+
+**3. Topic clusters (site architecture).** Every post belongs to one hub; hubs link to all their spokes,
+spokes link back to the hub and to 1–2 siblings, with descriptive, varied anchor text (no "click here").
+- Stay: homepage (`/`) ← treehouse-in-jibhi-with-private-jacuzzi, romantic-stay-in-jibhi-for-couples, where-to-stay, family trip.
+- Getting here: how-to-reach-jibhi-from-delhi (hub) ← Chandigarh / Manali / Shimla / HRTC bus spokes.
+- Seasons: best-time-to-visit-jibhi (hub) ← winter/snowfall, new year, summer/monsoon.
+- Things to do: places-to-visit-near-jibhi (hub) ← waterfall & Mini Thailand, Jalori/Serolsar, Chehni Kothi, treks.
+- Trip planning: itineraries, budget, Jibhi vs Tirthan/Shoja — link to the hubs above.
+When a new hub post goes live, update its spokes to link to it the same day.
+
+**4. Editor's bar for every post** (on top of "Writing a post"):
+- Read the top Indian pages for the keyword first; write down the intent (what the searcher must get), the format
+  that wins (list, table, guide), and 3 gaps. The post must close those gaps.
+- Answer first: the "Quick answer" box resolves the query in 40–60 words with numbers, then go deeper.
+- Experience (E-E-A-T): include specifics only a host on the river in central Jibhi can give, using approved facts
+  and clearly hedged local observations ("guests usually…", "in most winters…"). Never invent stories, quotes or numbers.
+- Dated facts carry the month and year they were checked; cite 2–4 Indian official/news sources with direct links.
+- Length follows intent: complete but not padded. Cut generic intros, repeated points and filler adjectives.
+- Titles: main keyword near the front, honest specific promise, ≤ 60 chars. Descriptions: benefit + detail + soft CTA, ≤ 155 chars.
+- FAQ questions come from real GSC queries and how Indians phrase them (incl. Hinglish), not invented ones.
+- Self-review before publish, as the editor: Does the first screen answer the query? Is anything vague, unverified or
+  copied? Would a Delhi couple planning this trip bookmark it? Is the Bawli mention useful rather than salesy?
+  Are the internal links on the right anchors? If any answer is no, fix it before the build.
+
+**5. Refresh cadence.** Review each post ~30 and ~90 days after publishing with its GSC data. Refresh seasonal posts
+6–8 weeks before their season (facts, year, road/weather status). Change `updated` only for real content changes.
+
+**6. Technical audit — first maintenance day of each month.** Check all pages: unique titles ≤ 60 and descriptions
+≤ 155; one H1; canonical correct; every page in sitemap.xml; no broken internal links; images in pages under ~300 KB
+(page images, not the 4K masters); alt text present; JSON-LD parses and matches visible content; no redirect chains.
+Fix what the rules allow; list the rest under "Needs Aajay".
+
+**7. Local SEO and trust.** Keep name, phone, email and location identical everywhere (site, schema, profiles).
+Keep the LodgingBusiness schema on `/` accurate to approved facts. Each weekly report gives Aajay concrete
+Google Business Profile and review actions — GBP and reviews move "jibhi stay" map rankings more than blog posts do.
+
+**8. Honest links only.** Earn links with genuinely useful guides (distance tables, month-by-month data, route
+breakdowns) that bloggers and communities want to cite; give Aajay outreach text in the weekly report. Never build links yourself.
+
+**9. Report like a senior.** In log.md and the weekly report, say what changed, why (which data), and what you expect
+to move — then check it 2–4 weeks later and say plainly whether it worked.
+
 ## Weekly rhythm (Asia/Kolkata)
 - **Mon / Wed / Fri — publish one new post** (see "Writing a post").
 - **Tue / Thu / Sat / Sun — SEO maintenance** (see "Maintenance day"). No new post.
@@ -65,7 +125,7 @@ Everything is for **Indian travellers and Google India**. Never use US/global re
 - Run the build, then the checks below, then commit: `git commit -m "Journal: <title>"` and push to `main`.
 
 ## Maintenance day
-Pick 1–2 of these, highest impact first:
+Start with the data triage in "Senior SEO playbook" §2, then pick 1–2 of these, highest impact first:
 - Refresh an older post (new facts, better intro, add FAQ, update `updated`).
 - Strengthen internal linking between posts and from the homepage footer "Jibhi guides" list (keep it ≤ 6 links).
 - Fix SEO issues on main pages (missing alt text, titles > 60 chars, broken links).
