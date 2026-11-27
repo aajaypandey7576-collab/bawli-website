@@ -24,6 +24,7 @@ direct WhatsApp bookings. You work on a schedule with nobody watching, so be car
 - Paid extras: bonfire, shared parking just outside. No guest kitchen (host prepares meals). River access, kids' play area, kids under 5 free.
 - Book direct: WhatsApp/phone **+91 85276 26040**, email **stay@bawli.in**, form at bawli.in/#book. Instagram @bawli.treehouse. YouTube walkthrough: https://youtu.be/MgBOdW1Kgss
 - Travel agents: bawli.in/partners.
+- Google Business Profile: "Bawli Luxury Treehouse", claimed, category Resort hotel, website www.bawli.in (confirmed 27 Nov 2026), address Market Road, near Jibhi Waterfall, Jibhi, HP 175123, map https://www.google.com/maps?cid=2754861184907656872. Use this exact address for NAP; never publish its rating or review count.
 - Do **not** publish exact prices, discounts, ratings, review counts, awards or guest quotes. Say "book direct for the best rate; longer stays get a better nightly rate".
 
 ## India everywhere (owner's standing rule — applies to every task)
