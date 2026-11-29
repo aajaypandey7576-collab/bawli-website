@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Opening Bawli Treehouse on MakeMyTrip…</title>
+<style>
+  html,body{height:100%;margin:0}
+  body{display:flex;align-items:center;justify-content:center;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:#faf8f3;color:#2b2b2b;text-align:center;padding:24px;box-sizing:border-box}
+  .dot{width:36px;height:36px;border:3px solid #e2dccf;border-top-color:#2e6b4f;border-radius:50%;margin:0 auto 18px;animation:s .8s linear infinite}
+  @keyframes s{to{transform:rotate(360deg)}}
+  h1{font-size:20px;font-weight:600;margin:0 0 8px}
+  p{font-size:15px;margin:0 0 16px;color:#555}
+  a.btn{display:inline-block;background:#2e6b4f;color:#fff;text-decoration:none;padding:12px 22px;border-radius:999px;font-weight:600}
+</style>
+</head>
+<body>
+<main>
+  <div class="dot" aria-hidden="true"></div>
+  <h1>Taking you to Bawli Treehouse on MakeMyTrip…</h1>
+  <p>Private duplex treehouse with its own jacuzzi, on the river in Jibhi.</p>
+  <a class="btn" id="go" href="https://www.makemytrip.com/hotels/hotel-review?hotelId=202512201422053508&city=CTJIBH&country=IN&homeStay=true&locusId=CTJIBH&locusType=city&_uCurrency=INR">Continue to MakeMyTrip</a>
+</main>
+<script>
+(function () {
+  var MMT = document.getElementById('go').href;
+  var LOG = 'https://script.google.com/macros/s/AKfycbwpvj40POBDXJnMg_rlMUfWYsHExgWcD8aLvxEZuLeENRz_jhRrEV5Hn9XwO-y-m3UztA/exec';
+  var q = new URLSearchParams(location.search);
+
+  var vid = '';
+  try {
+    vid = localStorage.getItem('bawli_vid') || '';
+    if (!vid) { vid = Date.now().toString(36) + Math.random().toString(36).slice(2, 8); localStorage.setItem('bawli_vid', vid); }
+  } catch (e) { vid = 'na'; }
+
+  var data = {
+    src: q.get('utm_source') || (q.get('fbclid') ? 'meta' : 'direct'),
+    cmp: q.get('utm_campaign') || '',
+    ad: q.get('utm_content') || '',
+    dev: /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) ? 'mobile' : 'desktop',
+    ref: (document.referrer || '').slice(0, 200),
+    vid: vid
+  };
+  var url = LOG + '?' + new URLSearchParams(data).toString();
+
+  var done = false;
+  function go() { if (done) return; done = true; location.replace(MMT); }
+
+  // Meta Pixel (injected site-wide by Netlify) – custom event for MMT hand-off
+  try { if (window.fbq) fbq('trackCustom', 'MMTRedirect', { campaign: data.cmp, ad: data.ad }); } catch (e) {}
+
+  try {
+    fetch(url, { mode: 'no-cors', keepalive: true }).then(go, go);
+  } catch (e) {
+    new Image().src = url;
+  }
+  setTimeout(go, 1200); // never keep the guest waiting
+})();
+</script>
+</body>
+</html>
