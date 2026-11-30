@@ -15,7 +15,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 2 | jibhi itinerary 2 days / 3 days | weekend trip to jibhi, jibhi 3 day plan | Plan trip | todo |
 | 2 | jibhi waterfall and mini thailand | how to reach jibhi waterfall, mini thailand jibhi | Local guide | todo |
 | 2 | best time to visit jibhi | jibhi weather month by month, जिभी घूमने का सबसे अच्छा समय | Plan season | done (best-time-to-visit-jibhi, 2026-11-27) |
-| 2 | where to stay in jibhi | best stays in jibhi, jibhi homestay vs treehouse | Book a stay | todo |
+| 2 | where to stay in jibhi | best stays in jibhi, jibhi homestay vs treehouse, best area to stay in jibhi, jibhi me kahan ruke | Book a stay | done (where-to-stay-in-jibhi, 2026-11-30) |
 | 2 | jalori pass and serolsar lake trek from jibhi | jalori pass road status, serolsar lake trek | Activity | todo |
 | 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | todo |
 | 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | todo |
@@ -52,3 +52,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | long weekend trip from delhi 2027 himachal | republic day 2027 long weekend trip, holi 2027 hill station | Plan trip | todo (idea 2026-11-27 — 2027 long-weekend table now in best-time post; watch GSC in Jan) |
 | 3 | delhi to kullu flight / kullu airport flights winter | bhuntar airport flights today, delhi kullu flight band | Plan travel | todo (idea 2026-11-28 — Tribune 2 Oct 2026: direct Delhi–Kullu stopped after 24 Oct; a "how to fly to Jibhi/Kullu this winter" section is in how-to-reach; watch GSC before any separate post, needs live schedule source) |
 | 3 | jibhi in december end / jibhi christmas week | jibhi 25 december, jibhi last week of december | Plan + book | todo (idea 2026-11-28 from GSC India: new-year post at 9, 1 impr — make sure first screen of jibhi-new-year-trip answers "late December" weather/crowds; refresh, not a new post) |
+| 3 | stay near jibhi waterfall / mini thailand | hotels near jibhi waterfall, stay near mini thailand jibhi | Book a stay | todo (idea 2026-11-30 — booking-intent variant; homepage/where-to-stay should answer it; fold into the waterfall & Mini Thailand post) |
+| 3 | shoja or jibhi which is better to stay | stay in shoja vs jibhi, shoja hotels winter | Compare | todo (idea 2026-11-30 — covered by the areas table in where-to-stay-in-jibhi; feed into the jibhi vs tirthan vs shoja post, avoid a second stay page) |
+| 3 | jibhi homestay with kitchen / self cooking | jibhi stay with kitchen, jibhi homestay for groups | Book a stay | todo (idea 2026-11-30 from competitor gaps — Bawli has no guest kitchen, so only as an honest section, not a Bawli page) |
