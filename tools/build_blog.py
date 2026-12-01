@@ -44,10 +44,10 @@ def load_posts():
         for k in ("title", "description", "date", "category", "image", "imageAlt"):
             if not meta.get(k):
                 sys.exit(f"{fn}: front-matter needs '{k}'")
-        if len(meta["description"]) > 160:
+        if len(meta["description"]) > 155:
             print(f"WARN {fn}: description is {len(meta['description'])} chars (aim <= 155)")
-        if len(meta.get("seoTitle", meta["title"])) > 65:
-            print(f"WARN {fn}: title over 65 chars")
+        if len(meta.get("seoTitle", meta["title"])) > 60:
+            print(f"WARN {fn}: seoTitle over 60 chars")
         posts.append(meta)
     posts.sort(key=lambda p: p["date"], reverse=True)
     return posts
@@ -138,7 +138,9 @@ def render_post(p, all_posts):
     rel = [q for q in all_posts if q["slug"] in p.get("related", [])] or [q for q in all_posts if q["slug"] != p["slug"]][:3]
     rel_html = f'<section class="related"><h2>Keep reading</h2><div class="cards">{"".join(card(q) for q in rel[:3])}</div></section>' if rel else ""
     upd = f' · Updated {nice(p["updated"])}' if p["updated"] != p["date"] else ""
-    return head(title + " | Bawli", p["description"], url, p["image"], ld) + f"""
+    # Brand suffix only when the full <title> still fits in 60 characters.
+    full_title = title + " | Bawli" if len(title) + 8 <= 60 else title
+    return head(full_title, p["description"], url, p["image"], ld) + f"""
 <main class="wrap">
   <div class="crumbs"><a href="/">Home</a> / <a href="/blog/">Journal</a> / {esc(p["category"])}</div>
   <article>
