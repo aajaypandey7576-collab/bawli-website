@@ -12,7 +12,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 1 | jibhi new year trip (seasonal: publish by early Dec) | new year in jibhi, christmas in jibhi, new year getaway himachal couples | Plan + book | done (jibhi-new-year-trip, 2026-11-20) |
 | 1 | romantic stay in jibhi for couples | honeymoon in jibhi, couple stay jibhi, anniversary getaway himachal | Book a stay | done (romantic-stay-in-jibhi-for-couples, 2026-11-25) |
 | 1 | things to do in jibhi | places to visit in jibhi, jibhi sightseeing, places near jibhi | Plan trip | done (places-to-visit-near-jibhi, 2026-11-23) |
-| 2 | jibhi itinerary 2 days / 3 days | weekend trip to jibhi, jibhi 3 day plan | Plan trip | todo |
+| 2 | jibhi itinerary 2 days / 3 days | weekend trip to jibhi, jibhi 3 day plan | Plan trip | done (jibhi-itinerary-2-3-days, 2026-12-02) |
 | 2 | jibhi waterfall and mini thailand | how to reach jibhi waterfall, mini thailand jibhi | Local guide | todo |
 | 2 | best time to visit jibhi | jibhi weather month by month, जिभी घूमने का सबसे अच्छा समय | Plan season | done (best-time-to-visit-jibhi, 2026-11-27) |
 | 2 | where to stay in jibhi | best stays in jibhi, jibhi homestay vs treehouse, best area to stay in jibhi, jibhi me kahan ruke | Book a stay | done (where-to-stay-in-jibhi, 2026-11-30) |
@@ -56,3 +56,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | shoja or jibhi which is better to stay | stay in shoja vs jibhi, shoja hotels winter | Compare | todo (idea 2026-11-30 — covered by the areas table in where-to-stay-in-jibhi; feed into the jibhi vs tirthan vs shoja post, avoid a second stay page) |
 | 3 | jibhi homestay with kitchen / self cooking | jibhi stay with kitchen, jibhi homestay for groups | Book a stay | todo (idea 2026-11-30 from competitor gaps — Bawli has no guest kitchen, so only as an honest section, not a Bawli page) |
 | 3 | places near jibhi within 100 km / day trips from jibhi | shangarh from jibhi, kasol from jibhi, jibhi to kullu distance | Plan trip | todo (idea 2026-12-01 from GSC India "places near jibhi within 100 kms" 8.4, 5 impr — now a section in places-to-visit; only a separate post if demand grows) |
+| 3 | jibhi itinerary 4 days / jibhi tirthan 4 days | jibhi tirthan valley itinerary, 3 nights 4 days jibhi | Plan trip | todo (idea 2026-12-02 from GSC India "4 days" on places post at 24 — now a section in jibhi-itinerary-2-3-days; watch GSC before a separate post) |
+| 3 | jibhi weekend trip from chandigarh | chandigarh to jibhi weekend, jibhi 2 days from chandigarh | Plan trip | todo (idea 2026-12-02 — fold into the chandigarh-to-jibhi post when written) |
+| 3 | jibhi trip in december itinerary | jibhi in december 3 days, jibhi winter itinerary | Plan season | todo (idea 2026-12-02 — winter swap table now in itinerary post; GSC "jibhi in december" 38–67 on winter/best-time posts; refresh, not a new post) |
