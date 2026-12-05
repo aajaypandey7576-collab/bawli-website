@@ -16,7 +16,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 POSTS_DIR = os.path.join(ROOT, "content", "posts")
 WA = "https://wa.me/918527626040?text=" + "Hi%20Bawli%2C%20I%20read%20your%20blog%20and%20want%20to%20check%20dates"
 AUTHOR = "Aajay Pandey"
-STATIC_PAGES = [("/", "1.0", "weekly"), ("/partners", "0.6", "monthly"), ("/blog/", "0.8", "weekly")]
+STATIC_PAGES = [("/", "1.0", "weekly"), ("/partners", "0.6", "monthly"), ("/treehouse/", "0.7", "monthly"), ("/blog/", "0.8", "weekly")]
 
 FONT = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
         '<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">')
