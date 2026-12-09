@@ -36,6 +36,7 @@ article li{margin:.35em 0}
 .quick p{margin:.3em 0}
 table{width:100%;border-collapse:collapse;margin:18px 0;font-size:16px}
 th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--faint);vertical-align:top}
+@media (max-width:640px){article table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:15px}th,td{padding:8px 9px;min-width:110px}}
 th{color:var(--gold);font-weight:600;font-size:14px;letter-spacing:.04em}
 .cta{background:var(--ink-3);border:1px solid var(--faint);border-radius:18px;padding:28px;margin:44px 0;text-align:center}
 .cta h2{margin-top:0}

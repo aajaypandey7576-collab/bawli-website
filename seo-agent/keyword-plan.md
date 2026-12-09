@@ -16,7 +16,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 2 | jibhi waterfall and mini thailand | how to reach jibhi waterfall, mini thailand jibhi, kulhi katandi, jibhi waterfall kaise jaye | Local guide | done (jibhi-waterfall-and-mini-thailand, 2026-12-07) |
 | 2 | best time to visit jibhi | jibhi weather month by month, जिभी घूमने का सबसे अच्छा समय | Plan season | done (best-time-to-visit-jibhi, 2026-11-27) |
 | 2 | where to stay in jibhi | best stays in jibhi, jibhi homestay vs treehouse, best area to stay in jibhi, jibhi me kahan ruke | Book a stay | done (where-to-stay-in-jibhi, 2026-11-30) |
-| 2 | jalori pass and serolsar lake trek from jibhi | jalori pass road status, serolsar lake trek | Activity | todo |
+| 2 | jalori pass and serolsar lake trek from jibhi | jalori pass road status, serolsar lake trek, jibhi to jalori pass distance, raghupur fort trek, jibhi lake | Activity | done (jalori-pass-and-serolsar-lake-trek, 2026-12-09) |
 | 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | todo |
 | 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | todo |
 | 3 | manali to jibhi | jibhi from manali day trip | Plan travel | todo |
@@ -66,3 +66,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | chhoie waterfall tirthan | chhoie waterfall trek, nagini to chhoie waterfall | Activity | todo (idea 2026-12-07 — sibling spoke for the Things-to-do hub; check overlap with a future Tirthan day-trip post) |
 | 3 | jibhi with kids in winter | jibhi family trip december, easy walks jibhi kids | Book a stay | todo (idea 2026-12-07 — fold into the family-trip-to-jibhi row; waterfall post already covers kid safety by the water) |
 | 3 | joginder nagar to jibhi / kangra toy train to kullu | pathankot to jibhi by train, toy train himachal to kullu | Plan travel | todo (idea 2026-12-08 — covered by the new railway-station table in how-to-reach; only a section, watch GSC) |
+| 3 | raghupur fort trek / raghupur fort weather | raghupur fort jibhi, fort near jibhi | Activity | todo (idea 2026-12-09 from GSC India: "raghupur fort weather" 11 (1), "fort near jibhi" 12 (1), "raghupur fort jibhi" 62 (1) — now a section in jalori-pass-and-serolsar-lake-trek; separate post only if demand grows) |
+| 3 | mini thailand jibhi in winter | jibhi waterfall frozen, mini thailand december | Local guide | todo (idea 2026-12-09 from GSC India: winter post at 12.3 (3 impr) — the waterfall post has the month table; add an H2/FAQ there on a maintenance day so the right URL ranks) |
+| 3 | jalori pass tunnel | jalori tunnel status, shoja bhargol tunnel | Plan travel | todo (idea 2026-12-09 — Tribune Dec 2024: 4.16 km tunnel alignment approved; news-type query, mention only, watch GSC) |
