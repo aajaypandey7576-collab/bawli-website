@@ -18,7 +18,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 2 | where to stay in jibhi | best stays in jibhi, jibhi homestay vs treehouse, best area to stay in jibhi, jibhi me kahan ruke | Book a stay | done (where-to-stay-in-jibhi, 2026-11-30) |
 | 2 | jalori pass and serolsar lake trek from jibhi | jalori pass road status, serolsar lake trek, jibhi to jalori pass distance, raghupur fort trek, jibhi lake | Activity | done (jalori-pass-and-serolsar-lake-trek, 2026-12-09) |
 | 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | todo |
-| 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | todo |
+| 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | done (chandigarh-to-jibhi, 2026-12-11) |
 | 3 | manali to jibhi | jibhi from manali day trip | Plan travel | todo |
 | 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | todo |
 | 3 | jibhi trip budget | jibhi trip cost for couple | Plan trip | todo |
@@ -57,7 +57,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | jibhi homestay with kitchen / self cooking | jibhi stay with kitchen, jibhi homestay for groups | Book a stay | todo (idea 2026-11-30 from competitor gaps — Bawli has no guest kitchen, so only as an honest section, not a Bawli page) |
 | 3 | places near jibhi within 100 km / day trips from jibhi | shangarh from jibhi, kasol from jibhi, jibhi to kullu distance | Plan trip | todo (idea 2026-12-01 from GSC India "places near jibhi within 100 kms" 8.4, 5 impr — now a section in places-to-visit; only a separate post if demand grows) |
 | 3 | jibhi itinerary 4 days / jibhi tirthan 4 days | jibhi tirthan valley itinerary, 3 nights 4 days jibhi | Plan trip | todo (idea 2026-12-02 from GSC India "4 days" on places post at 24 — now a section in jibhi-itinerary-2-3-days; watch GSC before a separate post) |
-| 3 | jibhi weekend trip from chandigarh | chandigarh to jibhi weekend, jibhi 2 days from chandigarh | Plan trip | todo (idea 2026-12-02 — fold into the chandigarh-to-jibhi post when written) |
+| 3 | jibhi weekend trip from chandigarh | chandigarh to jibhi weekend, jibhi 2 days from chandigarh | Plan trip | covered (chandigarh-to-jibhi, 2026-12-11) |
 | 3 | jibhi trip in december itinerary | jibhi in december 3 days, jibhi winter itinerary | Plan season | todo (idea 2026-12-02 — winter swap table now in itinerary post; GSC "jibhi in december" 38–67 on winter/best-time posts; refresh, not a new post) |
 | 3 | jibhi snowfall today / jibhi snow update | is it snowing in jibhi now, jibhi snowfall news | Plan season | todo (idea 2026-12-03 — first Dec western disturbance 4–6 Dec; a dated 'snow update' section in the winter guide, refreshed on maintenance days, beats a thin news post) |
 | 3 | jibhi nearest railway station | aut nearest railway station, jibhi by train from delhi | Plan travel | todo (idea 2026-12-06 from GSC India: how-to-reach post 7.5 and 9.5, 2 impr each — add a short verified answer/FAQ to how-to-reach on a maintenance day, not a new post) |
@@ -69,5 +69,8 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | raghupur fort trek / raghupur fort weather | raghupur fort jibhi, fort near jibhi | Activity | todo (idea 2026-12-09 from GSC India: "raghupur fort weather" 11 (1), "fort near jibhi" 12 (1), "raghupur fort jibhi" 62 (1) — now a section in jalori-pass-and-serolsar-lake-trek; separate post only if demand grows) |
 | 3 | mini thailand jibhi in winter | jibhi waterfall frozen, mini thailand december | Local guide | todo (idea 2026-12-09 from GSC India: winter post at 12.3 (3 impr) — the waterfall post has the month table; add an H2/FAQ there on a maintenance day so the right URL ranks) |
 | 3 | jalori pass tunnel | jalori tunnel status, shoja bhargol tunnel | Plan travel | todo (idea 2026-12-09 — Tribune Dec 2024: 4.16 km tunnel alignment approved; news-type query, mention only, watch GSC) |
-| 3 | chandigarh to jibhi distance by road | chandigarh to jibhi distance, chandigarh to jibhi by car | Plan travel | todo (idea 2026-12-10 from GSC India: itinerary post at 3 (1 impr) — supports the planned chandigarh-to-jibhi post on 11 Dec) |
+| 3 | chandigarh to jibhi distance by road | chandigarh to jibhi distance, chandigarh to jibhi by car | Plan travel | covered (chandigarh-to-jibhi, 2026-12-11) |
 | 3 | jibhi weather in january 2027 | jibhi temperature january, jibhi weather in february | Plan season | todo (idea 2026-12-10 from GSC India: new-year post 11 (1), winter post 49 for "jibhi temperature in january" — likely a month-table refresh of the winter post, not a new URL) |
+| 3 | mandi to jibhi distance / aut to jibhi taxi | aut tunnel to jibhi, mandi to jibhi bus | Plan travel | todo (idea 2026-12-11 from GSC India "aut tunnel to jibhi" 63 (1) — Aut/Banjar last-leg detail now in chandigarh-to-jibhi and how-to-reach; a section, not a new post, unless demand grows) |
+| 3 | ludhiana / jalandhar / amritsar to jibhi | punjab to jibhi road trip, ludhiana to jibhi distance | Plan travel | todo (idea 2026-12-11 — Punjab drivers join the same Kiratpur route; could be a short table row in chandigarh-to-jibhi if GSC shows queries) |
+| 3 | delhi to kullu manali highway status today | kiratpur manali highway jam, pandoh tunnel open | Plan travel | todo (idea 2026-12-11 — Tribune covers Pandoh–Takoli tunnels; news-type, mention only in route posts) |
