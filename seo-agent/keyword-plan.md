@@ -17,7 +17,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 2 | best time to visit jibhi | jibhi weather month by month, जिभी घूमने का सबसे अच्छा समय | Plan season | done (best-time-to-visit-jibhi, 2026-11-27) |
 | 2 | where to stay in jibhi | best stays in jibhi, jibhi homestay vs treehouse, best area to stay in jibhi, jibhi me kahan ruke | Book a stay | done (where-to-stay-in-jibhi, 2026-11-30) |
 | 2 | jalori pass and serolsar lake trek from jibhi | jalori pass road status, serolsar lake trek, jibhi to jalori pass distance, raghupur fort trek, jibhi lake | Activity | done (jalori-pass-and-serolsar-lake-trek, 2026-12-09) |
-| 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | todo |
+| 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | done (jibhi-vs-tirthan-valley-vs-shoja, 2026-12-14) |
 | 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | done (chandigarh-to-jibhi, 2026-12-11) |
 | 3 | manali to jibhi | jibhi from manali day trip | Plan travel | todo |
 | 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | todo |
@@ -78,3 +78,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | bawali tree house jibhi (misspelling) | bawali treehouse, bawdi tree house jibhi | Book a stay | todo (idea 2026-12-12 from GSC India: homepage 7.5, 8 impr — brand misspelling; ask Aajay to keep GBP/OTA names consistent, no on-page stuffing) |
 | 3 | jibhi in december | jibhi temperature in december, jibhi weather in december, is jibhi worth visiting in december | Plan season | todo (idea 2026-12-13 from GSC India: winter post 38 (3), best-time post 67 (2); several Indian blogs run dedicated "Jibhi in December 2026" pages. Winter post got "Jibhi in December" H3 today — watch to ~27 Dec before a separate post, to avoid cannibalising the winter post) |
 | 3 | hotels near jibhi waterfall | stay near jibhi waterfall, homestay near mini thailand jibhi | Book a stay | todo (idea 2026-12-13 from GSC India: homepage 4.5 (2). Bawli is ~50 m from the waterfall path — make this explicit in where-to-stay and the waterfall post before a new page) |
+| 3 | gushaini to jibhi distance / tirthan to jibhi | tirthan valley to jibhi distance, jibhi to gushaini taxi | Plan travel | todo (idea 2026-12-14 — distance now in the vs post; watch GSC, section not a new post) |
+| 3 | great himalayan national park permit / ghnp entry from tirthan | ghnp trek permit shairopa, ghnp day visit | Activity | todo (idea 2026-12-14 — official GHNP page lists Shamshi/Shairopa permit offices but no readable fee; needs a fee source before any post) |
+| 3 | tirthan valley in winter / tirthan valley snowfall | tirthan valley in december, tirthan valley snowfall time | Plan season | todo (idea 2026-12-14 from GSC India "tirthan valley snowfall time" 10 (1) on best-time post — watch before a post) |
