@@ -20,7 +20,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | done (jibhi-vs-tirthan-valley-vs-shoja, 2026-12-14) |
 | 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | done (chandigarh-to-jibhi, 2026-12-11) |
 | 3 | manali to jibhi | jibhi from manali day trip | Plan travel | todo |
-| 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | todo |
+| 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | done (family-trip-to-jibhi-with-kids, 2026-12-18) |
 | 3 | jibhi trip budget | jibhi trip cost for couple | Plan trip | todo |
 | 3 | cafes in jibhi | best food in jibhi, where to eat jibhi | Local guide | todo |
 | 3 | chehni kothi and great himalayan national park from jibhi | ghnp tirthan day trip | Activity | todo |
@@ -64,7 +64,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | jibhi snowfall today / jibhi himachal snowfall | jibhi snow news, jalori pass snowfall prediction | Plan season | covered (dated snow update + Jalori forecast FAQ in jibhi-in-winter-snowfall-guide, 2026-12-06; refresh the update every maintenance day through Feb) |
 | 3 | chamnal waterfall jibhi | chamnal waterfall, van vihar jibhi, forest rest house jibhi | Local guide | todo (idea 2026-12-07 — HP forest dept ecotourism page lists Chamnal ~500 m from FRH Jibhi; a section in the waterfall post first, separate post only if GSC shows demand) |
 | 3 | chhoie waterfall tirthan | chhoie waterfall trek, nagini to chhoie waterfall | Activity | todo (idea 2026-12-07 — sibling spoke for the Things-to-do hub; check overlap with a future Tirthan day-trip post) |
-| 3 | jibhi with kids in winter | jibhi family trip december, easy walks jibhi kids | Book a stay | todo (idea 2026-12-07 — fold into the family-trip-to-jibhi row; waterfall post already covers kid safety by the water) |
+| 3 | jibhi with kids in winter | jibhi family trip december, easy walks jibhi kids | Book a stay | todo (idea 2026-12-07 — covered: winter note and school-holiday table in family-trip-to-jibhi-with-kids, 2026-12-18) |
 | 3 | joginder nagar to jibhi / kangra toy train to kullu | pathankot to jibhi by train, toy train himachal to kullu | Plan travel | todo (idea 2026-12-08 — covered by the new railway-station table in how-to-reach; only a section, watch GSC) |
 | 3 | raghupur fort trek / raghupur fort weather | raghupur fort jibhi, fort near jibhi | Activity | todo (idea 2026-12-09 from GSC India: "raghupur fort weather" 11 (1), "fort near jibhi" 12 (1), "raghupur fort jibhi" 62 (1) — now a section in jalori-pass-and-serolsar-lake-trek; separate post only if demand grows) |
 | 3 | mini thailand jibhi in winter | jibhi waterfall frozen, mini thailand december | Local guide | todo (idea 2026-12-09 from GSC India: winter post at 12.3 (3 impr) — the waterfall post has the month table; add an H2/FAQ there on a maintenance day so the right URL ranks) |
@@ -87,3 +87,5 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | jibhi parking / parking in jibhi new year | banjar parking, jibhi me parking kahan kare, traffic plan banjar police | Plan travel | covered (H3 + table + FAQ in jibhi-new-year-trip, 2026-12-17; after 5 Jan move an evergreen version to how-to-reach if GSC shows demand) |
 | 3 | jibhi christmas snowfall 2026 | jibhi snowfall 25 december, shoja snowfall christmas, jalori pass christmas | Plan season | covered (forecast table in jibhi-new-year-trip + update in jibhi-in-winter-snowfall-guide, 2026-12-17; refresh with what really happened on 20, 22 and 26 Dec) |
 | 3 | amritsar to jibhi distance / punjab to jibhi | ludhiana to jibhi, jalandhar to jibhi by road | Plan travel | todo (idea 2026-12-17 from GSC India "amritsar to jibhi distance" 3 (1) on the itinerary post; a section in chandigarh-to-jibhi, needs checked distances) |
+| 3 | jibhi with parents / senior citizens | jibhi with elderly parents, jibhi me parents ke saath, less walking places jibhi | Plan trip | todo (idea 2026-12-18 — one Indian competitor page combines kids and seniors; ours covers kids only. Section first, separate post only if GSC shows demand) |
+| 3 | hill station with kids from delhi in january | winter vacation trip from delhi with kids 2027, himachal with kids in january | Plan trip | todo (idea 2026-12-18 — Delhi/Haryana school break reported 1–15 Jan 2027; watch the family post in GSC) |
