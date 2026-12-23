@@ -168,3 +168,4 @@ Only Google India positions count (Search Console, country = India). Rows marked
 | 2026-12-20 | jibhi itinerary 3 days | not in top 30 | Live Google India top-30 check via OpenSEO (location India, desktop, 20 Dec 2026). NOT comparable with Search Console averages. Last GSC (13 Dec): 10.5 (2). |
 | 2026-12-20 | jalori pass and serolsar lake trek | not in top 30 | Live Google India top-30 check via OpenSEO (location India, desktop, 20 Dec 2026). NOT comparable with Search Console averages. Last GSC (19 Dec): "plan a jibhi trek to jalori pass" 15.1 (24). |
 | 2026-12-20 | jibhi vs tirthan valley | not in top 30 | Live Google India top-30 check via OpenSEO (location India, desktop, 20 Dec 2026). NOT comparable with Search Console averages. Post is 6 days old. |
+| 2026-12-23 | manali to jibhi (new post) | India check not possible (GSC not connected) | Windsor.ai reads still paused on 23 Dec (9 accounts on the free plan). No position logged. |

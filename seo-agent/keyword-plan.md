@@ -19,7 +19,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 2 | jalori pass and serolsar lake trek from jibhi | jalori pass road status, serolsar lake trek, jibhi to jalori pass distance, raghupur fort trek, jibhi lake | Activity | done (jalori-pass-and-serolsar-lake-trek, 2026-12-09) |
 | 3 | jibhi vs tirthan valley vs shoja | where to stay tirthan valley or jibhi | Compare | done (jibhi-vs-tirthan-valley-vs-shoja, 2026-12-14) |
 | 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | done (chandigarh-to-jibhi, 2026-12-11) |
-| 3 | manali to jibhi | jibhi from manali day trip | Plan travel | todo |
+| 3 | manali to jibhi | jibhi from manali day trip, manali to jibhi distance, manali to jibhi bus | Plan travel | done (manali-to-jibhi, 2026-12-23) |
 | 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | done (family-trip-to-jibhi-with-kids, 2026-12-18) |
 | 3 | jibhi trip budget | jibhi trip cost for couple | Plan trip | todo |
 | 3 | cafes in jibhi | best food in jibhi, where to eat jibhi | Local guide | todo |
@@ -95,3 +95,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | unmarried couples stay in jibhi | is jibhi safe for couples, couple friendly hotels jibhi, unmarried couple id jibhi | Book a stay | covered (H3 + FAQ in romantic-stay-in-jibhi-for-couples, 2026-12-20; from Google India "People also ask". Aajay to confirm Bawli's own policy before it is stated) |
 | 3 | valentine trip to jibhi / republic day couple trip himachal | valentine weekend 2027 himachal, jibhi in february for couples | Book a stay | covered (dates table in romantic-stay-in-jibhi-for-couples, 2026-12-20; refresh by 10 Jan 2027, separate post only if GSC shows demand) |
 | 3 | jibhi or auli / jibhi better than manali | kasol or jibhi, jibhi vs manali | Compare | todo (idea 2026-12-20 from Google India "People also ask" on where-to-stay and itinerary searches; merge with the "jibhi vs manali for new year" row) |
+| 3 | kasol to jibhi | kasol to jibhi distance, kasol jibhi itinerary, manikaran to jibhi | Plan travel | todo (idea 2026-12-23 — Bhuntar is the shared junction; one line in manali-to-jibhi now, separate post only if GSC shows demand) |
+| 3 | kullu to jibhi / kullu to banjar bus | kullu to jibhi distance, kullu to banjar bus timing, bhuntar to jibhi taxi | Plan travel | todo (idea 2026-12-23 — bus listings disagree on Kullu–Banjar times; section in manali-to-jibhi, watch GSC) |
+| 3 | manali jibhi itinerary 5 days | manali kasol jibhi trip, manali and jibhi trip from delhi | Plan trip | todo (idea 2026-12-23 — Indian agent pages sell a Manali–Kasol–Jibhi circuit; Plan A/B table now in manali-to-jibhi; watch before a separate post) |
