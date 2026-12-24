@@ -98,3 +98,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | kasol to jibhi | kasol to jibhi distance, kasol jibhi itinerary, manikaran to jibhi | Plan travel | todo (idea 2026-12-23 — Bhuntar is the shared junction; one line in manali-to-jibhi now, separate post only if GSC shows demand) |
 | 3 | kullu to jibhi / kullu to banjar bus | kullu to jibhi distance, kullu to banjar bus timing, bhuntar to jibhi taxi | Plan travel | todo (idea 2026-12-23 — bus listings disagree on Kullu–Banjar times; section in manali-to-jibhi, watch GSC) |
 | 3 | manali jibhi itinerary 5 days | manali kasol jibhi trip, manali and jibhi trip from delhi | Plan trip | todo (idea 2026-12-23 — Indian agent pages sell a Manali–Kasol–Jibhi circuit; Plan A/B table now in manali-to-jibhi; watch before a separate post) |
+
+| 3 | jibhi republic day long weekend 2027 | republic day trip himachal from delhi, 26 january long weekend jibhi | Plan season | todo (idea 2026-12-24 — 26 Jan 2027 is a Tuesday, so a 4-day bridge from Sat 23 Jan; refresh the New Year post into a January holiday angle or a short new post in early Jan) |
+| 3 | jibhi weather today / jibhi temperature | jibhi ka mausam, jibhi temperature in december | Plan season | todo (idea 2026-12-24 — jibhi.life ranks with a weather page; likely a section in the winter guide, not a new URL) |
