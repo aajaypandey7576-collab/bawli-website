@@ -21,7 +21,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | chandigarh to jibhi | chandigarh to jibhi distance, chandigarh to jibhi bus | Plan travel | done (chandigarh-to-jibhi, 2026-12-11) |
 | 3 | manali to jibhi | jibhi from manali day trip, manali to jibhi distance, manali to jibhi bus | Plan travel | done (manali-to-jibhi, 2026-12-23) |
 | 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | done (family-trip-to-jibhi-with-kids, 2026-12-18) |
-| 3 | jibhi trip budget | jibhi trip cost for couple | Plan trip | todo |
+| 3 | jibhi trip budget | jibhi trip cost for couple | Plan trip | done (jibhi-trip-budget, 2026-12-25) |
 | 3 | cafes in jibhi | best food in jibhi, where to eat jibhi | Local guide | todo |
 | 3 | chehni kothi and great himalayan national park from jibhi | ghnp tirthan day trip | Activity | todo |
 | 3 | jibhi in summer / monsoon (seasonal: Mar–Jun) | jibhi in june, jibhi in july rain | Plan season | todo |
@@ -101,3 +101,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 
 | 3 | jibhi republic day long weekend 2027 | republic day trip himachal from delhi, 26 january long weekend jibhi | Plan season | todo (idea 2026-12-24 — 26 Jan 2027 is a Tuesday, so a 4-day bridge from Sat 23 Jan; refresh the New Year post into a January holiday angle or a short new post in early Jan) |
 | 3 | jibhi weather today / jibhi temperature | jibhi ka mausam, jibhi temperature in december | Plan season | todo (idea 2026-12-24 — jibhi.life ranks with a weather page; likely a section in the winter guide, not a new URL) |
+| 3 | jibhi trip under 10000 / jibhi budget trip from delhi | jibhi trip in 5000, cheap jibhi trip for students | Plan trip | todo (idea 2026-12-25 — Hindi news pages push '₹5,000 trips' with unrealistic bus fares; covered by the lean column in jibhi-trip-budget, watch GSC before a separate post) |
+| 3 | delhi to banjar bus | delhi to banjar volvo, banjar bus timings from delhi | Plan travel | todo (idea 2026-12-25 — AbhiBus lists ~10 AC Delhi–Banjar buses; section exists in how-to-reach, check GSC before any post) |
+| 3 | jibhi tour package vs self planned | jibhi package from delhi 3 days, jibhi package price | Compare | todo (idea 2026-12-25 — Google India page 1 for 'jibhi trip budget' is mostly packages; a 'package or DIY' section now in jibhi-trip-budget, no doorway page) |
