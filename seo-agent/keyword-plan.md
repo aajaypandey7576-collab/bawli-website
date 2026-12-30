@@ -22,7 +22,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | manali to jibhi | jibhi from manali day trip, manali to jibhi distance, manali to jibhi bus | Plan travel | done (manali-to-jibhi, 2026-12-23) |
 | 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | done (family-trip-to-jibhi-with-kids, 2026-12-18) |
 | 3 | jibhi trip budget | jibhi trip cost for couple | Plan trip | done (jibhi-trip-budget, 2026-12-25) |
-| 3 | cafes in jibhi | best food in jibhi, where to eat jibhi | Local guide | todo |
+| 3 | cafes in jibhi | best food in jibhi, where to eat jibhi | Local guide | done (cafes-in-jibhi, 2026-12-30) |
 | 3 | chehni kothi and great himalayan national park from jibhi | ghnp tirthan day trip | Activity | todo |
 | 3 | jibhi in summer / monsoon (seasonal: Mar–Jun) | jibhi in june, jibhi in july rain | Plan season | todo |
 | 3 | workation in jibhi | wifi stays jibhi, work from mountains himachal | Book a stay | todo |
@@ -108,3 +108,5 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | best day to travel to jibhi for new year / jibhi weather 30 december | jibhi weather new year 2027, himachal weather 31 december | Plan season | todo (idea 2026-12-26 — IMD now has clearing on 30 Dec; covered by the day table in jibhi-new-year-trip, watch GSC) |
 | 3 | holi 2027 trip himachal / jibhi in march | holi long weekend 2027 hill station from delhi, jibhi in march weather | Plan season | todo (idea 2026-12-28 — Holi 2027 long weekend sits in the best-time table; seasonal window opens late Jan–Feb, check GSC first) |
 | 3 | is it safe to travel to himachal in snow / himachal road status today | himachal roads closed today, kullu road status snow, manali traffic today | Plan travel | todo (idea 2026-12-28 — Republic Day 2026 news: 685 roads shut, 8 km Manali jams; news-type, keep as dated lines in season posts, no thin news URL) |
+| 3 | trout in jibhi / trout fishing jibhi | where to eat trout jibhi, trout season himachal | Local guide | todo (idea 2026-12-30 — HP bans wild trout catch 1 Nov–28 Feb; now an H3 in cafes-in-jibhi; watch GSC before any post) |
+| 3 | himachali food in jibhi / siddu in jibhi | kullu dham jibhi, jibhi local food | Local guide | todo (idea 2026-12-30 — dish table now in cafes-in-jibhi; separate post only if GSC shows demand) |
