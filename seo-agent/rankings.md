@@ -212,3 +212,11 @@ Only Google India positions count (Search Console, country = India). Rows marked
 | 2026-12-29 | bawli treehouse jibhi (brand) | homepage **1.7** (132, 1 click) | GSC India. |
 | 2026-12-29 | hotels in jibhi with jacuzzi | homepage **1.0** (53, 0 clicks) | GSC India. CTR gap persists at position 1 (also "jibhi resort with jacuzzi" 1.3 / 26, "treehouse in jibhi" 1.0 / 28) — map pack/OTAs likely take the clicks; GBP is the lever. |
 | 2026-12-29 | jibhi (head term) / jibhi himachal | itinerary post **1.7** (153) and 1.1 (22) on 2–11 Dec, **no impressions since 13 Dec** | GSC India. The itinerary page as a whole had 0 query impressions from 13 Dec after the 12 Dec title test → test failed; old title restored 29 Dec. |
+| 2026-12-31 | ALL — GSC India | 28 days (last_28dT, data to ~29 Dec): **10 clicks / 3,373 impr** across 476 India query rows | GSC India via Windsor.ai, account https://www.bawli.in/. Same 10 clicks as 29 Dec; impressions +88. |
+| 2026-12-31 | jibhi me barf kab girti hai | winter post **3.5** (141 impr, 1 click) | GSC India. Holding (29 Dec: 3.5 / 133). |
+| 2026-12-31 | jibhi me snowfall kab hota hai | winter post **3.9** (116, 3 clicks) | GSC India. 29 Dec: 4.1. Also "jibhi m snowfall kab hota hai" 5.4 (109), "kya jibhi m snowfall hota hai" 5.2 (90). |
+| 2026-12-31 | jibhi weather in january 2027 | best-time post **9.5** (28) + "jibhi weather january 2027" 9.8 (10) | GSC India. Striking distance → new H3 "Jibhi weather in January 2027" + 2 FAQs today. Expect top 6 by ~14 Jan. |
+| 2026-12-31 | pandoh to jibhi distance | Chandigarh post **8.9** (7) | GSC India. Small sample; Pandoh row added to the distance-left table today. |
+| 2026-12-31 | chandigarh to jibhi distance | Chandigarh post **9.1** (271, 0 clicks) | GSC India. Flat vs 29 Dec. |
+| 2026-12-31 | jibhi waterfall to mini thailand distance | waterfall post **7.7** (72, 1 click) | GSC India. First click on the 15 Dec H3/table answer. "mini thailand jibhi" 11.2 (107) still weak. |
+| 2026-12-31 | places near jibhi within 50 kms | places-to-visit post **9.0** (41) | GSC India. New striking-distance query; candidate for a distance-from-Jibhi table refresh. |
