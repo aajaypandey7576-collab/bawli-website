@@ -220,3 +220,6 @@ Only Google India positions count (Search Console, country = India). Rows marked
 | 2026-12-31 | chandigarh to jibhi distance | Chandigarh post **9.1** (271, 0 clicks) | GSC India. Flat vs 29 Dec. |
 | 2026-12-31 | jibhi waterfall to mini thailand distance | waterfall post **7.7** (72, 1 click) | GSC India. First click on the 15 Dec H3/table answer. "mini thailand jibhi" 11.2 (107) still weak. |
 | 2026-12-31 | places near jibhi within 50 kms | places-to-visit post **9.0** (41) | GSC India. New striking-distance query; candidate for a distance-from-Jibhi table refresh. |
+| 2027-01-01 | treks near jibhi (+ treks in jibhi, trek in jibhi, trek near jibhi) | places-to-visit post **43–55** (1–2 each) | GSC India, last 28 days. Weak; new Chehni Kothi spoke published today and linked from the places post's treks H2. Re-check ~15 Jan. |
+| 2027-01-01 | chehni kothi trek | new post /blog/chehni-kothi-trek-from-jibhi/ — no impressions yet | GSC India: no Chehni queries in the last 28 days; new coverage. |
+| 2027-01-01 | plan a jibhi trek to jalori pass | Jalori post **14.3** (29) | GSC India. Striking distance; candidate for a maintenance-day FAQ/H3 wording match. |

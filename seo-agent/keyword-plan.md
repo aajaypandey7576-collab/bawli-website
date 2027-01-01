@@ -23,7 +23,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | family trip to jibhi with kids | jibhi with kids, family stay jibhi | Book a stay | done (family-trip-to-jibhi-with-kids, 2026-12-18) |
 | 3 | jibhi trip budget | jibhi trip cost for couple | Plan trip | done (jibhi-trip-budget, 2026-12-25) |
 | 3 | cafes in jibhi | best food in jibhi, where to eat jibhi | Local guide | done (cafes-in-jibhi, 2026-12-30) |
-| 3 | chehni kothi and great himalayan national park from jibhi | ghnp tirthan day trip | Activity | todo |
+| 3 | chehni kothi and great himalayan national park from jibhi | ghnp tirthan day trip | Activity | Chehni part done (chehni-kothi-trek-from-jibhi, 2027-01-01); GHNP/Tirthan day trip still todo |
 | 3 | jibhi in summer / monsoon (seasonal: Mar–Jun) | jibhi in june, jibhi in july rain | Plan season | todo |
 | 3 | workation in jibhi | wifi stays jibhi, work from mountains himachal | Book a stay | todo |
 | 3 | snow in shoja / shoja in winter | shoja snowfall, jibhi frozen waterfall | Plan season | todo (idea 2026-11-19, from winter SERP) |
@@ -35,7 +35,7 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | treks from jibhi | jibhi trek, easy treks near jibhi, chehni kothi / serolsar / raghupur fort trek | Activity | todo (idea 2026-11-21 from GSC India query "jibhi trek" — may fold into the jalori/serolsar post) |
 | 3 | tree house in shoja | shoja treehouse stay, shoja jibhi stay | Book a stay | todo (idea 2026-11-21 — homepage already #1 in GSC India; likely a section in where-to-stay, not its own post) |
 | 3 | jibhi tirthan valley hotels | stay between jibhi and tirthan, tirthan valley jibhi hotels | Book a stay | todo (idea 2026-11-21 from GSC India — fits the jibhi vs tirthan vs shoja post) |
-| 3 | chehni kothi trek | chehni kothi from jibhi, shringa rishi temple bagi | Activity | todo (idea 2026-11-23 — sources disagree on distance/time; a precise local guide could win) |
+| 3 | chehni kothi trek | chehni kothi from jibhi, shringa rishi temple bagi | Activity | done (chehni-kothi-trek-from-jibhi, 2027-01-01) |
 | 3 | jibhi places to visit in winter | what is open in jibhi in december, jalori pass closed what to do | Plan season | todo (idea 2026-11-23 — covered as a section in places-to-visit-near-jibhi; watch GSC before a separate post) |
 | 3 | serolsar lake trek from jalori | serolsar lake distance, serolsar lake in november | Activity | todo (idea 2026-11-23 — fold into the jalori/serolsar row) |
 | 3 | jibhi nearest airport | nearest airport to jibhi, bhuntar to jibhi distance | Plan travel | todo (idea 2026-11-24 from GSC India: old URL ranked 13 — make sure how-to-reach post answers it in the first lines; section, not a new post) |
@@ -112,3 +112,6 @@ India only: keywords are what Indian travellers search on Google India (Indian c
 | 3 | himachali food in jibhi / siddu in jibhi | kullu dham jibhi, jibhi local food | Local guide | todo (idea 2026-12-30 — dish table now in cafes-in-jibhi; separate post only if GSC shows demand) |
 | 3 | places near jibhi within 50 km | places to visit near jibhi within 50 km, jibhi ke paas ghumne ki jagah | Things to do | todo (idea 2026-12-31 — GSC India 9.0 / 41 impr on places-to-visit-near-jibhi; refresh that post with a distance-from-Jibhi table, no new URL) |
 | 3 | jibhi snowfall january 2027 | jibhi snowfall today, jibhi me january me barf | Plan season | todo (idea 2026-12-31 — IMD WD 2–4 Jan and 6–7 Jan; keep as dated lines in the winter post, watch GSC) |
+| 3 | treks near jibhi | treks in jibhi, trek near jibhi, easy treks near jibhi | Activity | todo (idea 2027-01-01 from GSC India: places-to-visit post 43–55 (1–2 impr each, 4 variants) — strengthen the places post "Treks near Jibhi" H2 into a comparison table linking Serolsar/Raghupur/Chehni spokes before any new URL) |
+| 3 | shringa rishi temple banjar | shringa rishi temple bagi, shringa rishi mandir jibhi | Local guide | todo (idea 2027-01-01 — trailhead of the Chehni walk; an H3/FAQ in chehni-kothi-trek-from-jibhi first, watch GSC) |
+| 3 | kath kuni architecture himachal / kath kuni stay jibhi | kath kuni house jibhi, traditional wooden houses himachal | Local guide | todo (idea 2027-01-01 from Chehni research — Tribune/Hindu cover kath-kuni; a section, not a post, unless GSC shows demand) |
