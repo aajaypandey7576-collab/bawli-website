@@ -223,3 +223,10 @@ Only Google India positions count (Search Console, country = India). Rows marked
 | 2027-01-01 | treks near jibhi (+ treks in jibhi, trek in jibhi, trek near jibhi) | places-to-visit post **43–55** (1–2 each) | GSC India, last 28 days. Weak; new Chehni Kothi spoke published today and linked from the places post's treks H2. Re-check ~15 Jan. |
 | 2027-01-01 | chehni kothi trek | new post /blog/chehni-kothi-trek-from-jibhi/ — no impressions yet | GSC India: no Chehni queries in the last 28 days; new coverage. |
 | 2027-01-01 | plan a jibhi trek to jalori pass | Jalori post **14.3** (29) | GSC India. Striking distance; candidate for a maintenance-day FAQ/H3 wording match. |
+| 2027-01-02 | ALL — GSC India | 28 days (last_28dT): **13 clicks / 3,364 impr** across 478 India query rows | GSC India via Windsor.ai, account https://www.bawli.in/ (country filter applied after the pull; the API's own country filter returned 0 rows). Clicks 11 → 13 vs 1 Jan. |
+| 2027-01-02 | jibhi me snowfall kab hota hai | winter post **3.8** (127 impr, 3 clicks) | GSC India. Holding (31 Dec: 3.9). "jibhi me barf kab girti hai" 3.5 (132, 1 click); "kya jibhi m snowfall hota hai" 5.3 (95, 1 click); "jibhi m snowfall kab hota hai" 5.1 (108). |
+| 2027-01-02 | mini thailand jibhi | waterfall post **11.2** (107, 0 clicks) + "jibhi mini thailand" 11.7 (27) + "jibhi waterfall mini thailand" 9.5 (25) | GSC India. Striking distance → new H2 "What is Mini Thailand in Jibhi?" today. Expect top 8 by ~16 Jan. |
+| 2027-01-02 | jibhi waterfall to mini thailand distance | waterfall post **7.8** (78, 1 click) | GSC India. Flat vs 31 Dec (7.7). |
+| 2027-01-02 | chandigarh to jibhi distance | Chandigarh post **9.3** (272, 0 clicks) | GSC India. Flat (31 Dec: 9.1). |
+| 2027-01-02 | flights to jibhi | how-to-reach **8.1** (289) + old URL /blog/delhi-to-jibhi/ 9.8 (270) | GSC India. How-to-reach improving (8.6 on 29 Dec); old URL's impressions are from before 26 Dec. |
+| 2027-01-02 | plan a jibhi trek to jalori pass | Jalori post **14.3** (29) | GSC India. Flat; FAQ wording match still pending. |
